@@ -1,0 +1,204 @@
+# DESIGN SYSTEM WAKTU, RITME PEMERINTAHAN, & KOMPRESI SKALA 10 TAHUN: REPUBLIK 1708
+
+**Proyek:** Simulator Presiden Republik 1708  
+**Jenis Dokumen:** Spesifikasi Arsitektur Temporal, Kompresi Waktu 10 Tahun, & Ekonomi Perhatian (*Temporal Engine, Time-Scale Compression & Attention Economy Design System*)  
+**Peran Dokumen:** Panduan konseptual dan teknis bagi pengembang mesin simulasi, perancang antarmuka, dan penulis skenario *open-source* mengenai cara waktu bergerak di dalam permainan—bagaimana masa jabatan 10 tahun disimulasikan tanpa memaksa pemain memainkan ribuan hari kosong secara manual, sekaligus mempertahankan ketegangan manajemen waktu harian di meja Presiden.  
+**Sifat Proyek:** Open-Source / Gotong Royong  
+**Status:** Spesifikasi Konseptual & Teknis Terkonsolidasi  
+**Integrasi:** *Design System Kelindan*, *Design System Simulator Presiden*, dan *Design System Birokrasi, Institusi, Aktor, & Mesin Epistemik*.
+
+---
+
+## 1. Masalah Dasar: Paradoks 3.600 Hari vs. Ekonomi Perhatian
+
+Dua periode kepresidenan di **Republik 1708** berlangsung selama **10 tahun**. Jika dimainkan hari demi hari secara manual dengan 4 blok waktu per hari, pemain harus melewati lebih dari **14.400 giliran keputusan**. Skala seperti itu akan membuat permainan melelahkan, penuh klik administratif kosong, dan kehilangan ketegangan dramatisnya.
+
+Sebaliknya, jika waktu langsung melompat per bulan atau per tahun seperti gim strategi makro biasa, permainan akan kehilangan identitas utamanya: **dilema ekonomi perhatian di meja Presiden**, di mana membaca satu berkas audit secara mendalam berarti membiarkan krisis lain membusuk pada sore harinya.
+
+### Solusi Arsitektural: *Dynamic Temporal Zoom* (Zoom Waktu Adaptif)
+**Republik 1708** memecahkan paradoks tersebut dengan memisahkan **detak hitung mesin (*Simulation Tick*)** dari **pengalaman interaksi pemain (*Player Interaction Mode*)**:
+
+1. **Di balik layar**, mesin simulasi tetap berdetak setiap **1 hari kalender** agar rambatan kausalitas *Kelindan*, jeda pengiriman laporan daerah, dan pembusukan berkas bekerja secara organik.
+2. **Di layar pemain**, waktu tidak diputar manual hari demi hari. Waktu mengalir otomatis melewati hari-hari rutin, lalu **mengerem dan memperbesar skala (*zoom in*) menjadi Mode Hari Aktif 4 Blok** hanya ketika terjadi krisis, sidang strategis, negosiasi besar, atau ketika Presiden sendiri memutuskan untuk turun tangan mengintervensi jalannya pemerintahan.
+
+---
+
+## 2. Hierarki Satuan Waktu Simulasi
+
+Agar perhitungan mesin (*Kelindan*, *Birokrasi*, dan *Epistemik*) presisi dan mudah diuji oleh kontributor *open-source*, kalender **Republik 1708** menggunakan standar tahun simulasi **360 hari**:
+
+| Satuan Waktu | Durasi | Fungsi dalam Mesin Simulasi |
+| :--- | :--- | :--- |
+| **1. *Tick* Harian (*Simulation Day*)** | **1 Hari Kalender** | Detak dasar mesin kausalitas. Menghitung pergeseran stok *Kelindan*, usia berkas (*dossier age*), jeda perjalanan informasi, dan progres eksekusi kebijakan. |
+| **2. Blok Perhatian (*Attention Block*)** | **4 Blok / Hari Aktif** | Unit waktu mikro (*Pagi, Siang, Sore, Malam*) yang hanya aktif saat pemain masuk ke **Meja Hari Aktif**. |
+| **3. Siklus Bulanan (*Operational Month*)** | **30 Hari** | Siklus rutin pemerintahan: pencairan anggaran operasional, rilis survei berkala, laporan fiskal bulanan, dan pembaruan sentimen media sosial. |
+| **4. Siklus Triwulan (*Quarter*)** | **90 Hari** | Siklus evaluasi kinerja kementerian, masa sidang DPR, laporan audit berkala, dan peninjauan target pembangunan. |
+| **5. Tahun Anggaran (*Fiscal Year*)** | **360 Hari** (12 Bulan) | Siklus penuh APBN, pidato kenegaraan tahunan, akumulasi *Silent Systemic Drift*, dan evaluasi tahunan koalisi. |
+| **6. Satu Periode (*Presidential Term*)** | **1.800 Hari** (5 Tahun) | Siklus penuh masa jabatan sebelum menghadapi **Gerbang Pemilu Periode Kedua** di akhir Tahun ke-5. |
+| **7. Durasi Maksimal Permainan** | **3.600 Hari** (10 Tahun) | Batas konstitusional dua periode kepresidenan menuju *Diegetic Legacy Ending* (kecuali terjadi *Early Termination*). |
+
+---
+
+## 3. Arsitektur Waktu Dua Mode (*Dual-Mode Temporal Engine*)
+
+Selama permainan berlangsung, antarmuka waktu bergerak di antara dua mode operasi: **Mode Arus Kalender** dan **Mode Meja Hari Aktif**.
+
+    [MODE A: ARUS KALENDER PEMERINTAHAN (Strategic Flow)]
+     Waktu berjalan otomatis (1 Hari = 1-2 detik | Pause / 1x / 2x / Lompat ke Agenda)
+     - Mesin Kelindan & Birokrasi berdetak tiap hari di latar belakang
+     - Potongan berita, memo ringan, & indikator suhu sosial mengalir di meja
+            │
+            ├──> Pemicu Rem Otomatis (Krisis / Deadline Berkas / Jadwal Rapat)
+            ├──> Atau Pemain menekan tombol [INTERVENSI / MASUK MEJA KERJA]
+            ▼
+    [MODE B: MEJA HARI AKTIF (Tactical 4-Block Mode)]
+     Waktu kalender berhenti (Paused) -> Pemain membelanjakan kapasitas blok:
+     [PAGI: 100 AU] -> [SIANG: 100 AU] -> [SORE: 100 AU] -> [MALAM: 100 AU Opsional]
+            │
+            ├──> Setelah blok hari selesai (atau pemain klik [AKHIRI HARI AKTIF])
+            ▼
+    Kembali ke [MODE A: ARUS KALENDER PEMERINTAHAN]
+
+### 3.1. Mode A: Arus Kalender Pemerintahan (*Strategic Flow*)
+Digunakan untuk melewati hari-hari administratif biasa tanpa membebani pemain dengan klik berulang:
+* **Kecepatan Putar:** Pemain dapat menjeda (*Pause*), menjalankan kecepatan normal (`1x` = ~1,5 detik per hari simulasi), kecepatan cepat (`2x` = ~0,6 detik per hari), atau menekan **Lompat ke Agenda/Peristiwa Berikutnya** (*Skip to Next Event*).
+* **Aktivitas Latar Belakang:** Pada setiap detak hari (`Day + 1`), kementerian menjalankan kebijakan yang sudah disetujui, *Penguasa Kecil* di daerah mengelola wilayahnya, pasar merespons harga energi/pangan, dan *Kabinet Bayangan* memantau janji kampanye.
+* **Umpan Diegetik Berjalan:** Saat kalender mengalir, kliping berita, ringkasan mingguan Sekretaris Kabinet, dan perkembangan proyek muncul secara non-intrusif di sudut meja kerja agar pemain tetap merasakan denyut negara.
+
+### 3.2. Mode B: Meja Hari Aktif (*Tactical 4-Block Mode*)
+Digunakan saat Presiden harus mengambil keputusan strategis atau menangani krisis secara langsung:
+* **Waktu Berhenti Saat Berpikir:** Di dalam Hari Aktif, pemain bebas membaca berkas yang sudah dibuka, membandingkan laporan antarlembaga, dan menyusun draf pidato tanpa dikejar jam *real-time*. Waktu hanya maju ketika pemain mengeksekusi tindakan yang memakan **Unit Perhatian (*Attention Units*)**.
+* **Keluar dari Hari Aktif:** Jika krisis utama hari itu telah ditangani dan sisa berkas hanya bersifat rutin, pemain tidak wajib menghabiskan seluruh blok hingga malam—pemain dapat menekan **Serahkan ke Sekretaris Kabinet / Akhiri Hari Aktif** untuk kembali ke **Arus Kalender**.
+
+### 3.3. Aturan Rem Otomatis (*Auto-Interrupt Rules*)
+Untuk memastikan pemain tidak pernah melewatkan momen krusial saat **Arus Kalender** berjalan cepat, sistem otomatis menghentikan waktu (*auto-pause*) dan membuka **Meja Hari Aktif** apabila terjadi salah satu kondisi berikut:
+1. **Ledakan Krisis Baru (*Crisis Eruption*):** Bencana ekologis, kerusuhan massa, kelangkaan pangan/BBM akut, serangan siber, atau ketegangan geopolitik yang memengaruhi dalam negeri.
+2. **Tenggat Pembusukan Berkas (*Dossier Critical Threshold*):** Berkas yang sebelumnya ditunda mencapai batas kritis dan membutuhkan keputusan segera sebelum meledak di luar kendali.
+3. **Jadwal Kenegaraan Tetap (*Scheduled Institutional Event*):** Sidang Kabinet Paripurna, pembahasan RUU kritis bersama DPR, negosiasi dengan pimpinan koalisi/oligarki, rilis audit besar, atau jadwal Pidato Kenegaraan.
+4. **Anomali Epistemik / Bocoran Besar:** Terjadinya kebocoran dokumen internal (*leaking war*), laporan pelanggaran berat aparat, atau lonjakan tagar perlawanan di media sosial.
+
+---
+
+## 4. Ekonomi Perhatian & Matematika Blok Harian
+
+Di dalam **Meja Hari Aktif**, setiap hari dibagi menjadi **4 Blok Waktu** yang diukur menggunakan **Unit Perhatian (*Attention Units* / AU)** agar tindakan kecil dan besar memiliki biaya yang proporsional.
+
+### 4.1. Kapasitas Empat Blok Waktu
+
+| Blok Waktu | Kapasitas Dasar | Karakteristik & Aturan Mekanik |
+| :--- | :--- | :--- |
+| **Pagi** | **100 AU** *(dapat berkurang akibat lembur)* | Penyaringan memo awal dari Sekretaris Kabinet, pembacaan ringkasan berita, dan penetapan arah harian. |
+| **Siang** | **100 AU** | Waktu utama rapat terbatas antarkementerian, pemanggilan pakar/aktivis, dan negosiasi dengan DPR/oligarki. |
+| **Sore** | **100 AU** | Eksekusi arahan teknis, pengarahan aparat/intelijen, dan penyampaian pidato atau pernyataan pers. |
+| **Malam (Lembur)** | **100 AU** *(Opsional)* | Waktu tambahan bagi Presiden untuk membedah audit mentah atau menulis pidato sendirian. **Memakai AU Malam akan memotong kapasitas Blok Pagi hari aktif berikutnya sebesar 1:1** (misal: lembur 60 AU malam ini membuat Blok Pagi besok hanya memiliki 40 AU), disertai penurunan ketajaman pembacaan detail pada memo. |
+
+### 4.2. Klasifikasi Biaya Tindakan (*Action Cost Tiers*)
+Pemain dapat menggabungkan beberapa tindakan ringan dalam satu blok, atau menghabiskan satu hingga dua blok penuh untuk manuver berat:
+
+| Tingkat Tindakan | Biaya Waktu | Contoh Aktivitas di Meja Presiden |
+| :--- | :--- | :--- |
+| **1. Administratif** | **25 AU** *(¼ Blok)* | Membaca ringkasan memo Seskab, menandatangani disposisi rutin, menyetujui jadwal seremonial, atau melakukan aktivitas santai satir (*memberi makan ikan di kolam istana*). |
+| **2. Eksekutif** | **50 AU** *(½ Blok)* | Memanggil 1 menteri teknis, meminta laporan pendalaman tertulis, menginstruksikan pantauan intelijen, atau menggelar konferensi pers singkat. |
+| **3. Strategis** | **100 AU** *(1 Blok Penuh)* | Uji silang lintas lembaga dalam satu meja, negosiasi alot dengan ketua partai/taipan oligarki, merakit pidato kenegaraan lengkap, atau membedah dokumen audit mentah. |
+| **4. Penanganan Krisis / Lapangan** | **150 – 200 AU** *(1½ – 2 Blok)* | Memimpin komando penanganan bencana nasional secara langsung, negosiasi konflik wilayah berdarah, atau melakukan verifikasi lapangan mendadak tanpa protokol seremonial. |
+
+> **Catatan Desain:** Ketika sisa AU di blok berjalan tidak mencukupi untuk tindakan berikutnya (misalnya tersisa 25 AU di blok *Pagi*, lalu pemain memilih tindakan *Eksekutif* 50 AU), waktu otomatis bergeser melintasi batas blok ke *Siang* dan memotong sisa biaya dari blok *Siang*.
+
+---
+
+## 5. Jeda Waktu (*Time Lag*), Pembusukan Berkas, & Pipa Eksekusi
+
+Karena mesin berdetak per **1 hari kalender**, seluruh hubungan antara keputusan Presiden, birokrasi, dan realitas lapangan tunduk pada tiga aturan temporal:
+
+### 5.1. Keterlambatan Epistemik (*Epistemic Arrival Lag*)
+Peristiwa di dunia nyata tidak seketika muncul di meja Presiden pada hari yang sama. Waktu tibanya informasi (`arrival_day`) dihitung berdasarkan jarak geografis, infrastruktur komunikasi, dan hambatan birokrasi:
+* **Peristiwa Ibu Kota & Pasar Keuangan:** Tiba dalam **0 – 1 hari**.
+* **Laporan Kementerian & Audit Administratif:** Tiba dalam **3 – 14 hari** (dapat melambat hingga 30 hari jika ditahan oleh *Ring 1* atau menteri yang menyembunyikan masalah).
+* **Peristiwa Daerah Ekstraksi, Pesisir ZEE, & Pedalaman:** Tiba dalam **2 – 10 hari** melalui jaringan media/aktivis, atau **14 – 45 hari** dalam laporan resmi *Penguasa Kecil* yang cenderung memoles keadaan (*kultur ABS*).
+
+### 5.2. Pembusukan Berkas (*Dossier Decay & Time-to-Live*)
+Setiap berkas laporan yang masuk memiliki masa berlaku (*Time-to-Live* / TTL dalam satuan hari simulasi):
+* **Fase Hijau (Hari ke-1 s.d. ke-7):** Masalah masih terlokalisasi; biaya waktu dan politik untuk menyelesaikannya relatif rendah.
+* **Fase Kuning (Hari ke-8 s.d. ke-21):** Masalah mulai merambat ke sektor lain; muncul tekanan media sosial, dan aktor lokal mulai mengambil inisiatif sendiri.
+* **Fase Merah / Eskalasi (Lewat Tenggat TTL):** Berkas berubah menjadi krisis terbuka (demonstrasi meluas, pemogokan distribusi, atau korban jiwa jatuh) dan memicu **Auto-Interrupt** yang memaksa Presiden masuk ke **Meja Hari Aktif** dengan pilihan yang jauh lebih mahal.
+
+### 5.3. Jeda Pipa Implementasi Kebijakan (*Policy Lead Time*)
+Kebijakan yang diteken Presiden tidak pernah mengubah variabel *Ground Truth* pada keesokan paginya. Setiap kebijakan memiliki durasi pematangan yang dipengaruhi oleh **kapasitas organisasi** dan **sikap menteri pelaksana**:
+
+| Jenis Intervensi | Rentang Waktu Normal | Jika Terkena *Slow-Walking* | Jika Menggunakan *Emergency Override* |
+| :--- | :--- | :--- | :--- |
+| **Instruksi Operasional / Aparat** | 1 – 7 Hari | 14 – 30 Hari | 1 Hari *(risiko pelanggaran HAM tinggi)* |
+| **Regulasi Eksekutif (Perpres / Keppres)** | 15 – 45 Hari | 60 – 150 Hari | 3 – 7 Hari *(rawan gugatan hukum)* |
+| **Realokasi Anggaran & Subsidi** | 30 – 90 Hari | 120 – 240 Hari | 7 – 15 Hari *(kebocoran rente melonjak)* |
+| **Pembentukan Undang-Undang (DPR)** | 90 – 270 Hari | 360+ Hari / Mandek | Tidak tersedia *(terkunci konstitusi)* |
+| **Reformasi Kultur & Kapasitas Institusi** | 360 – 1.080 Hari | Gagal / Mandek | Tidak bisa dipaksakan secara instan |
+
+---
+
+## 6. Peta Ritme 10 Tahun & Jangkar Kalender Institusional
+
+Agar perjalanan 10 tahun memiliki struktur dramatik yang terasa seperti memimpin negara sungguhan, kalender dibagi ke dalam empat fase besar dengan jangkar peristiwa rutin:
+
+### 6.1. Jangkar Rutin Sepanjang Tahun (360 Hari)
+* **Setiap Hari ke-1 Bulan (30 Hari sekali):** Rilis **Laporan Ringkas Ekonomi & Fiskal**, pembaruan **Dasbor Pelacak Janji Kabinet Bayangan**, dan rilis satu dari beberapa **Lembaga Survei** (masing-masing dengan metodologi dan biasnya sendiri).
+* **Setiap Hari ke-90 (Triwulan):** Evaluasi kinerja kementerian dan serapan anggaran; peluang bagi Presiden untuk mengevaluasi posisi menteri atau menghadapi tuntutan evaluasi dari partai koalisi.
+* **Hari ke-240 (Bulan ke-8 Tahunan):** **Pidato Kenegaraan & Nota Keuangan RAPBN**—momen strategis tahunan di mana Presiden menetapkan prioritas anggaran tahun berikutnya dan merakit pidato utama di hadapan parlemen serta publik.
+
+### 6.2. Empat Fase Dramatik 10 Tahun Pemerintahan
+
+| Fase Pemerintahan | Rentang Waktu | Fokus Utama & Dinamika Waktu |
+| :--- | :--- | :--- |
+| **Fase I: Bulan Madu & Konsolidasi** | **Tahun 1 – Tahun 2** *(Hari 1 – 720)* | Utang budi kepada oligarki dan koalisi mulai ditagih; anggaran tahun pertama masih terkunci oleh warisan pemerintahan lama; krisis awal menguji ketajaman Presiden membaca bias laporan. |
+| **Fase II: Ujian Struktural & Friksi** | **Tahun 3 – Tahun 4** *(Hari 721 – 1.440)* | Dampak jangka menengah kebijakan mulai terasa; konflik agraria, ketegangan kartel migas/tambang, dan tekanan *Credibility Debt* memuncak; perang bocoran antarmenteri mulai bermunculan. |
+| **Fase III: Tahun Politik & Gerbang Pemilu** | **Tahun 5** *(Hari 1.441 – 1.800)* | Frekuensi *Auto-Interrupt* meningkat; koalisi dan media menuntut pembuktian janji kampanye; berakhir pada **Pemilu Periode Kedua** di Hari ke-1.800 yang menentukan apakah permainan berlanjut atau berakhir. |
+| **Fase IV: Warisan, Suksesi, & Bebek Lumpuh** | **Tahun 6 – Tahun 10** *(Hari 1.801 – 3.600)* | Beban pemilu berganti menjadi pertarungan warisan sejarah (*legacy*). Pada Tahun 8–10, frekuensi *slow-walking* meningkat karena birokrasi dan partai mulai menghitung calon penerus berikutnya. |
+
+---
+
+## 7. Kontrol *Pacing* & Anti-Repetisi (*Event Director Budget*)
+
+Untuk menjamin permainan tidak terasa terlalu lambat ataupun terlalu terburu-buru, **Pengarah Peristiwa (*Event Director*)** mengatur kepadatan **Hari Aktif** menggunakan anggaran waktu per tahun:
+
+* **Kuota Hari Aktif Tahunan:** Sistem menargetkan **10 hingga 14 Hari Aktif per Tahun Simulasi** (sekitar **50 – 70 Hari Aktif** untuk satu periode 5 tahun, dan **100 – 140 Hari Aktif** untuk dua periode penuh 10 tahun).
+* **Masa Jeda Tenang (*Cooldown Window*):** Setelah pemain menyelesaikan sebuah **Hari Aktif** yang melelahkan, sistem memberikan jarak minimal **7 hingga 15 hari simulasi** sebelum memicu *Auto-Interrupt* non-darurat berikutnya, memberi ruang bagi kebijakan yang baru diputuskan untuk mulai bergerak di dalam mesin *Kelindan*.
+* **Kepadatan Krisis Dinamis:** Jika negara berada dalam stabilitas tinggi dan tata kelola bersih, hari-hari mengalir lebih tenang dengan fokus pada agenda pembangunan dan diplomasi. Sebaliknya, jika negara dilanda defisit kronis, represi aparat, dan *Credibility Debt* tinggi, krisis beruntun akan mempersempit masa jeda sehingga Presiden merasa benar-benar terkepung oleh keadaan.
+
+---
+
+## 8. Kontrak Teknis & Struktur Data Waktu (`/engine/clock`)
+
+Untuk memudahkan implementasi pada kode mesin simulasi, berikut adalah kontrak struktur data konseptual yang mengatur seluruh status waktu:
+
+    TimeState:
+      total_days_elapsed: 412          # Hari ke-412 sejak pelantikan (Tahun 2, Bulan 2, Hari 22)
+      term: 1                          # 1 (Tahun 1-5) atau 2 (Tahun 6-10)
+      year: 2                          # 1 s.d. 10
+      month: 2                         # 1 s.d. 12 (masing-masing 30 hari)
+      day_of_month: 22                 # 1 s.d. 30
+      mode: "ACTIVE_DAY"               # "STRATEGIC_FLOW" | "ACTIVE_DAY"
+      flow_speed: 0                    # 0 (Paused), 1 (1x), 2 (2x)
+      active_day_state:
+        current_block: "SIANG"         # "PAGI" | "SIANG" | "SORE" | "MALAM"
+        remaining_au:
+          PAGI: 0
+          SIANG: 50
+          SORE: 100
+          MALAM: 100
+        next_day_morning_penalty: 0    # Potongan AU untuk Blok Pagi hari aktif berikutnya
+        overtime_streak: 0             # Jumlah hari aktif berturut-turut menggunakan Blok Malam
+
+    ScheduledPipelineItem:
+      id: "pol_audit_migas_01"
+      type: "POLICY_EXECUTION"         # "EPISTEMIC_ARRIVAL" | "DOSSIER_DECAY" | "POLICY_EXECUTION" | "INSTITUTIONAL_ANCHOR"
+      start_day: 390
+      target_day: 435                  # Selesai dalam 45 hari simulasi
+      assigned_institution: "kementerian_esdm"
+      interrupt_on_complete: true      # Apakah memicu Auto-Interrupt saat target_day tercapai
+
+### Ringkasan Alur *Loop* Utama Mesin Waktu
+1. Jika `mode == "STRATEGIC_FLOW"` dan `flow_speed > 0`, mesin memajukan `total_days_elapsed += 1` setiap interval detik.
+2. Pada setiap `total_days_elapsed += 1`, mesin menjalankan:
+   * Pembaruan variabel kausalitas harian (**Design System Kelindan**).
+   * Pemrosesan progres antrean di `ScheduledPipelineItem` (**Design System Birokrasi & Epistemik**).
+   * Pengecekan kondisi **Aturan Rem Otomatis (*Auto-Interrupt*)**.
+3. Jika kondisi *Auto-Interrupt* terpenuhi (atau pemain menekan tombol intervensi), mesin mengubah `mode = "ACTIVE_DAY"`, mereset `remaining_au` (dengan memperhitungkan `next_day_morning_penalty`), dan menyerahkan kendali penuh kepada pemain di meja kerja Presiden.
