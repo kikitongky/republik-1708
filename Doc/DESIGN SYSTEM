@@ -1,0 +1,161 @@
+# DOKUMEN 01: ARSITEKTUR INTI, KONTEKS DUNIA, & SPESIFIKASI SISTEM DASAR
+
+**Proyek:** Simulator Presiden Republik 1708 (Open-Source Project)  
+**Target Pembaca:** Agen Perancang Teknis, *Game Systems Engineer*, & Kontributor Konten  
+**Status Dokumen:** Spesifikasi Pondasi (Jangkar bagi Dokumen 02 – 06)
+
+---
+
+## 1. Identitas Proyek & Filosofi Desain
+
+**Simulator Presiden Republik 1708** adalah permainan simulasi politik, ekonomi, dan psikologi kekuasaan berbasis teks dan antarmuka diegetik (*Zero-HUD*). Pemain berperan langsung sebagai Presiden terpilih di masa kini yang harus menavigasi pemerintahan di tengah jaringan oligarki, birokrasi berderau, geopolitik global, dan kesadaran kelas masyarakat.
+
+### Prinsip Desain Utama
+1. **Politik adalah Ruang Privat:** Mesin simulasi menghubungkan kebijakan tingkat tinggi (konsesi tambang, mafia impor migas, posisi *non-blok*, hingga draf pidato) secara langsung ke indikator paling personal warga negara (harga beras, harga pembalut, cukai rokok, biaya SPP/UKT, hingga keselamatan nyawa warga).
+2. **Permainan Epistemik (*Zero-HUD Psychology*):** Layar permainan **tidak menampilkan bar statistik** (tidak ada bar stres, bar moralitas, atau angka kepuasan publik yang selalu terlihat). Realitas objektif disembunyikan di dalam mesin (*Ground Truth*). Pemain hanya berinteraksi dengan kesaksian yang bias, tertunda, dan berderau. Tekanan psikologis dialami langsung oleh pemain melalui kelangkaan waktu dan tumpukan informasi yang saling bertabrakan.
+3. **Arsitektur *Data-Driven* (Gotong Royong):** Proyek ini dirancang sebagai *open-source*. Seluruh logika matematika dan kausalitas dikunci di dalam *Core Engine*, sementara karakter, krisis, kebijakan, dan cabang peristiwa ditulis dalam berkas data deklaratif (`JSON`/`YAML`) agar komunitas dapat berkontribusi secara modular.
+
+---
+
+## 2. Konteks Dunia: Latar Sejarah & Sosio-Politik "Republik 1708"
+
+Agar mesin simulasi memiliki konteks sosio-politik yang membumi dan relevan dengan realitas empiris Indonesia, dunia permainan berlatar di sebuah negara kepulauan modern bernama **Republik 1708**.
+
+### Warisan Sejarah & Terjemahannya ke Variabel Awal Mesin
+Pemain tidak memulai permainan dari ruang hampa, melainkan mewarisi struktur kekuasaan yang dibentuk oleh empat fase sejarah:
+
+| Fase Sejarah Republik 1708 | Realitas Sosio-Politik yang Diwariskan | Dampak Teknis pada Kondisi Awal (*Initial State*) |
+| :--- | :--- | :--- |
+| **1. Kolonialisme Belanda & Kemerdekaan (75 Tahun Lalu)** | Hukum agraria dan ekstraksi sumber daya alam masih menyisakan watak kolonial; ketimpangan pembangunan antara pusat (ibu kota) dan wilayah pinggiran/pedalaman. | Tingginya laten konflik pertanahan dan sentimen kedaerahan/separatisme di wilayah kaya sumber daya alam (analog Aceh & Papua). |
+| **2. Cengkeraman Otoritarianisme (*Era Orde Lama/Baru*)** | Tiga dekade kekuasaan militeristik yang menumpas gerakan kiri/komunis lewat pembantaian massal, mengkooptasi birokrasi, dan melahirkan konglomerasi kroni. | **Intelijen & Militer** memiliki otonomi dan budaya operasi senyap yang kuat; kasus pelanggaran HAM berat masa lalu tetap menggantung sebagai beban diplomatik dan tuntutan aktivis. |
+| **3. Gelombang Reformasi & Transisi Demokrasi** | Lahirnya kebebasan pers, lembaga antikorupsi (**KPK**), **Komnas HAM**, serta organisasi masyarakat sipil (**ICW**, **LBH**), namun diikuti oleh pembajakan demokrasi oleh kartel partai dan biaya politik mahal. | Sistem multi-partai yang transaksional; lembaga pengawas negara dapat berjalan independen atau dilemahkan melalui revisi UU dan seleksi pimpinan. |
+| **4. Republik 1708 Hari Ini (Masa Pemerintahan Pemain)** | Masyarakat terpolarisasi secara digital; muncul gerakan warga kritis berbasis data (**Kabinet Bayangan**); ekonomi bertumpu pada ekstraksi komoditas mentah dan rente impor energi. | Tingkat skeptisisme kelas terpelajar tinggi, kerentanan ekonomi kelas bawah terhadap inflasi pangan/energi, serta dominasi *gatekeeper* migas dan oligarki tambang. |
+
+---
+
+## 3. Fase Inisiasi Permainan (Hari Pertama di Istana)
+
+Permainan dimulai tepat pada **Hari ke-1** setelah pelantikan Presiden. Pemain naik ke tampuk kekuasaan bukan sebagai tokoh tunggal yang bersih, melainkan hasil kompromi dari tiga kekuatan penyokong yang sejak hari pertama langsung menagih imbalan:
+* **Oligarki Pemodal:** Menuntut kepastian izin tambang, kelonggaran AMDAL, dan proteksi bisnis impor.
+* **Partai Koalisi:** Menuntut jatah kursi menteri strategis, proyek kementerian, dan perlindungan hukum bagi kader.
+* **Masyarakat & Pemilih:** Menuntut realisasi janji perubahan, keterjangkauan harga kebutuhan pokok, dan keadilan hukum.
+
+### Langkah Setup Awal Pemain
+Sebelum masuk ke siklus harian pertama, pemain melakukan tiga konfigurasi awal yang langsung menginisiasi variabel di mesin:
+1. **Penamaan Kabinet:** Pemain menamai kabinetnya (misal: *Kabinet Kerja Nyata*, *Kabinet Restorasi*, dll.) yang akan menjadi identitas resmi di seluruh tajuk berita, dokumen negara, dan arsip sejarah *ending*.
+2. **Pemilihan Janji Kampanye (3 Janji Utama):** Pemain memilih tiga komitmen politik utama (contoh: *Menurunkan Harga Pangan & Energi*, *Menuntaskan Pelanggaran HAM Masa Lalu*, *Memberantas Mafia Migas*, atau *Pembangunan Infrastruktur Nasional*). Ketiga janji ini otomatis dicatat ke dalam **Dasbor Pelacak Janji Publik** milik **Kabinet Bayangan** sebagai tolok ukur *Credibility Debt* (Utang Kredibilitas).
+3. **Penentuan Program Prioritas Awal:** Pemain menetapkan fokus alokasi anggaran tahun pertama (contoh: hilirisasi tambang, subsidi pendidikan/SPP, atau modernisasi pertahanan maritim) yang langsung memicu reaksi awal dari menteri terkait, pasar, dan masyarakat sipil.
+
+---
+
+## 4. Tiga Hukum Besi & Arsitektur Tiga Lapisan
+
+### Tiga Hukum Besi Simulasi
+1. **Pemisahan Realitas & Persepsi (*Epistemic Fog*):** Mesin menyimpan angka sebenarnya (*Ground Truth*), sedangkan pemain hanya menerima laporan yang telah melewati filter bias sumber (Menteri memperindah capaian, Intelijen membesar-besarkan ancaman, Sekretaris Kabinet melindungi kroni Ring 1).
+2. **Perhatian sebagai Mata Uang Absolut (*Attention Economy*):** Waktu dibagi menjadi **4 Blok Harian** (*Pagi, Siang, Sore, Malam*). Membaca laporan mentah, menggelar rapat lintas lembaga, atau memanggil ahli independen memakan blok waktu besar. Memakai **Blok Malam** (lembur) akan memangkas jatah blok *Pagi* keesokan harinya secara organik tanpa bar kelelahan buatan.
+3. **Abai adalah Keputusan (*Autonomous World & Active Negligence*):** Dunia tidak menunggu pemain. Berkas yang didiamkan akan mengalami pembusukan (*dossier decay*) dan tereskalasi. Pemain juga memiliki opsi **pengabaian aktif** yang bersifat remeh atau satir (misalnya: *masuk kamar mandi dan mencukur bulu*, *memberi makan ikan di kolam istana*, atau *tidur siang*) untuk membakar blok waktu—yang tetap tercatat di log istana dan dapat bocor menjadi skandal empati di media sosial.
+
+### Arsitektur Teknis 3 Lapisan
+
+```text
++-------------------------------------------------------------------+
+| LAYER 2: ANTARMUKA EPISTEMIK & DIEGETIK (Visible to Player)       |
+| - Meja Kerja (Map Berkas, Jam, Memo Sekretaris, Draf RUU)         |
+| - Konsol Pidato Modular & Kanal Media Sosial / Kliping Pers       |
+| - Rilis Lembaga Survei (Bias vs Independen)                       |
++---------------------------------+---------------------------------+
+                                  ^
+                   (Filter Bias, Derau, & Jeda Waktu)
+                                  |
++---------------------------------+---------------------------------+
+| LAYER 1: EKOSISTEM AKTOR & LEMBAGA OTONOM (Semi-Visible)          |
+| - Kabinet, Kepala Intelijen, Penguasa Kecil (Daerah), & Oligarki  |
+| - DPR, Yudikatif, KPK, Komnas HAM                                 |
+| - Civil Society: Kabinet Bayangan, ICW, LBH, Ormas, & Solo Dev    |
++---------------------------------+---------------------------------+
+                                  ^
+                    (Baca & Tulis Variabel Negara)
+                                  |
++---------------------------------+---------------------------------+
+| LAYER 0: MESIN KAUSALITAS / GROUND TRUTH (Hidden from Player)     |
+| - Ekonomi Makro-Mikro (Migas, Beras, Pembalut, Rokok, SPP, GDP)   |
+| - Geopolitik Non-Blok (Selat Hormuz, Perang Rusia-Ukraina, AI)    |
+| - Sosiologi Kelas & Social Learning (Ring 1, Elite, Menengah,     |
+|   Terpelajar, Bawah, Silent Majority)                             |
++-------------------------------------------------------------------+
+```
+
+---
+
+## 5. Siklus Kampanye (2 Periode) & *Diegetic Legacy Ending*
+
+### Rentang Waktu & Evaluasi Tengah Jalan
+* Permainan berlangsung maksimal **10 Tahun (2 Periode)** yang dibagi ke dalam siklus mingguan/bulanan.
+* **Gerbang Pemilu (Akhir Tahun ke-5):** Mesin mengevaluasi akumulasi sentimen riil tiap kelas masyarakat, logistik koalisi/oligarki, serta beban *Credibility Debt*. Jika kalah, permainan berakhir di Periode 1; jika menang, pemain masuk ke Periode 2 tanpa beban pemilu berikutnya.
+
+### Kondisi Kejatuhan Prematur (*Early Termination*)
+Permainan dapat berakhir seketika di tengah periode jika variabel tersembunyi menembus ambang batas kritis:
+1. **Revolusi Rakyat (*People Power*):** Titik didih ekonomi kelas bawah bertemu dengan radikalisasi kelas terpelajar akibat represi brutal.
+2. **Pemakzulan (*Impeachment*):** Pecahnya koalisi parlemen yang bersatu dengan lembaga yudikatif akibat skandal konstitusional atau operasi senyap yang bocor.
+3. **Kudeta:** Hilangnya loyalitas faksi bersenjata dan pemodal secara bersamaan di tengah krisis legitimasi publik.
+4. **Kolaps Fiskal:** Gagal bayar utang negara dan terhentinya pasokan impor energi/pangan nasional.
+
+### Format Akhir Permainan: Artefak Sejarah (*Diegetic Ending*)
+Tidak ada layar skor numerik di akhir permainan. *Legacy* pemerintahan disajikan melalui **tiga artefak diegetik**:
+1. **Kliping Berita & Arsip Media:** Kompilasi tajuk utama media arus utama maupun independen dari hari pelantikan hingga hari terakhir menjabat.
+2. **Kapsul Waktu Media Sosial:** Unggahan viral paling ikonik yang terekam di ingatan publik—termasuk pelacakan janji dari **Kabinet Bayangan**, skandal log santai Presiden yang bocor, dan catatan dari skenario meta **Solo Dev** pembuat game simulator politik.
+3. **Testimoni Orang Dalam & Lawan Politik:** Pernyataan personal dari para karakter kunci (Menteri, Kepala Intelijen, Oligarki, Ketua Partai, hingga Aktivis) mengenai nasib mereka dan penilaian mereka terhadap kepemimpinan pemain.
+
+---
+
+## 6. Standar Arsitektur *Open-Source* (*Data-Driven*)
+
+Seluruh agen teknis wajib mematuhi pemisahan direktori berikut agar kontributor eksternal dapat menambah skenario, tokoh ahli, kebijakan, atau dinamika komoditas tanpa menyentuh kode mesin inti:
+
+```text
+/republik-1708
+├── /engine                 # Kode sumber mesin utama (State Machine, Solver Ekonomi, AI Aktor)
+├── /data                   # Konten modular terbuka (JSON / YAML)
+│   ├── /initial_states     # Konfigurasi negara, janji kampanye, & program awal
+│   ├── /actors             # Profil menteri, intel, oligarki, ahli, & tokoh masyarakat sipil
+│   ├── /dossiers           # Berkas krisis, konflik agraria, skandal migas, & opsi aksi
+│   ├── /policies           # RUU, skema cukai/subsidi, izin tambang, & dampak kausalitasnya
+│   ├── /media_and_speech   # Modul pidato, template berita, algoritma buzzer, & lembaga survei
+│   └── /endings            # Kondisi pemicu kejatuhan & generator artefak legacy
+└── /docs                   # Dokumentasi Teknis Lengkap (Dokumen 01 s.d. Dokumen 06)
+```
+
+---
+
+## 7. Daftar Isi Spesifikasi Teknis Lanjutan (Dokumen 02 – 06)
+
+Dokumen ini menjadi rujukan utama bagi lima dokumen spesifikasi teknis berikutnya yang akan dirancang secara berurutan:
+
+* **DOKUMEN 02: Mesin Kausalitas Ekonomi, Geopolitik, & Rantai Pasok**
+  * Skema matematika variabel tersembunyi (*Layer 0*).
+  * Model transmisi geopolitik (konflik Selat Hormuz, perang Rusia-Ukraina, rantai pasok AI, posisi *non-blok*, dan pelanggaran ZEE oleh kapal asing).
+  * Dinamika *gatekeeper* (mafia) impor migas pada anak usaha BUMN energi dan efek dominonya terhadap harga beras, harga pembalut (barang domestik), tarif cukai rokok, dan biaya SPP/UKT.
+  * Mekanika ekstraksi tambang (proses AMDAL, pemodal, pembebasan lahan, serta pertukaran antara pertumbuhan GDP dengan kerusakan ekologi dan korban jiwa).
+
+* **DOKUMEN 03: Arsitektur Karakter, Birokrasi, & Mesin Epistemik**
+  * Struktur data psikologis karakter (*Core Desire*, *Temperament*, *Ties*, *Breaking Point*).
+  * Formula perhitungan *noise* (kebisingan) dan distorsi bias dalam laporan Menteri, Kepala Intelijen, Sekretaris Kabinet, serta Penguasa Kecil di daerah.
+  * Sistem matriks aksi pada meja kerja (delegasi menteri, pengerahan intelijen, pemanggilan pakar pro-rakyat vs pro-oligarki, serta opsi pengabaian aktif).
+  * Logika tindakan otonom aktor di belakang layar saat Presiden abai atau melemburkan waktu.
+
+* **DOKUMEN 04: Sosiologi Kelas, *Social Learning*, & Ekosistem Masyarakat Sipil**
+  * Segmentasi populasi Republik 1708 (*Ring 1, Elite/Oligarki, Kelas Menengah, Kalangan Terpelajar, Masyarakat Bawah, Silent Majority*).
+  * Algoritma *Social Learning*: bagaimana publik mengubah perilaku berdasarkan pengamatan atas represi aparat, kriminalisasi aktivis, dan inkonsistensi kebijakan.
+  * Spesifikasi agen pengawas otonom: **Kabinet Bayangan** (dasbor pelacak janji), **ICW**, **LBH**, **Komnas HAM**, **Ormas**, serta skenario meta **Solo Dev**.
+  * Model lembaga survei dengan berbagai afiliasi kepentingan sebagai sensor persepsi pemain.
+
+* **DOKUMEN 05: Sistem Pidato Modular, Kontrol Pers, & Perang Narasi**
+  * Arsitektur perakitan pidato Presiden (Topik, Nada, Klaim Data, Janji Kebijakan, Sasaran).
+  * Formula akumulasi **Utang Kredibilitas (*Credibility Debt*)** dan dampaknya terhadap kepercayaan pasar maupun publik.
+  * Mekanika ekosistem media sosial, pengerahan *buzzer*, dan spektrum pengendalian pers (pembredelan, tekanan iklan negara, *gatekeeping* redaksi, hingga intimidasi).
+
+* **DOKUMEN 06: Lembaga Negara, Instrumen Hukum, & Eskalasi Keamanan**
+  * Dinamika kekuasaan trias politika: negosiasi RUU dengan Legislatif (DPR) dan intervensi terhadap Yudikatif.
+  * Mekanika kooptasi dan pelemahan lembaga independen (**KPK** dan **Komnas HAM**).
+  * Spektrum pengerahan aparat dan intelijen: kriminalisasi terukur (penggunaan pasal karet/UU ITE untuk menjerat aktivis lingkungan meski ada perlindungan formal), operasi rahasia/penghilangan paksa, serta eskalasi konflik bersenjata di wilayah pedalaman akibat rasisme dan ketidakadilan struktural.
+  * Spesifikasi logika pemicu *End-States* dan generator artefak *Diegetic Legacy*.
