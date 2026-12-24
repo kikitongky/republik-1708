@@ -10,7 +10,7 @@
 
 | ID | Konflik | Lokasi Dokumen | Status | Resolusi yang Sudah Diterapkan |
 | :--- | :--- | :--- | :--- | :--- |
-| **C-1** | **Jumlah hari dalam 1 tahun simulasi:** `360 hari` vs `~3.650 hari` | `03_Sistem/Design_System_Waktu.md` vs `03_Sistem/Design_System_Presiden.md` | `RESOLVED` | Ditetapkan **360 hari/tahun** (12 bulan × 30 hari, 1.800/periode, 3.600/maks). |
+| **C-1** | **Jumlah hari & format kalender simulasi:** `360 hari` vs `~3.650 hari` | `03_Sistem/Design_System_Waktu.md` vs `03_Sistem/Design_System_Presiden.md` | `RESOLVED` | **Diputuskan (revisi):** Gunakan **kalender Masehi riil (Gregorian 365/366 hari)** mulai **Pemilu 2024 (14 Feb 2024)** → Pelantikan **20 Okt 2024** → Pemilu **Feb 2029** → Akhir Periode 2 **20 Okt 2034**, dengan laporan ekonomi/menteri **Q1–Q4**. |
 | **C-2** | **"Indikator suhu sosial" vs Zero-HUD** | `03_Sistem/Design_System_Waktu.md` vs `02_Pengalaman/Experience_Design.md` | `RESOLVED` | Frasa "indikator suhu sosial" dihapus; diganti umpan artefak (kliping, surat, audiensi). |
 | **C-3** | **Visibilitas Unit Perhatian (AU)** | `03_Sistem/Design_System_Waktu.md` vs `02_Pengalaman/Experience_Design.md` (`U-2`) | `RESOLVED` | AU disembunyikan di mesin (`100 AU/blok`); UI menampilkan **4 slot agenda/blok** (`1 slot = 25 AU`). |
 | **C-4** | **Waktu penalti lembur Blok Malam** | `03_Sistem/Design_System_Waktu.md` vs `02_Pengalaman/Experience_Design.md` (`U-8`) | `RESOLVED` | Memotong Pagi **hari kalender berikutnya** secara 1:1; penalti ketajaman baca tersembunyi dihapus. |
@@ -61,3 +61,4 @@
 | **ADR-005** | Format SaveGame Hibrida | `PROPOSED` | Simpan `schemaVersion + seed + initialSnapshot + commandLog[] + latestStateSnapshot` secara *offline*. |
 | **ADR-006** | Model AI Aktor Otonom | `PROPOSED` | Gunakan *Utility Scoring* berbasis atribut numerik deklaratif (`YAML/JSON`), bukan *behavior tree* raksasa atau LLM *runtime*. |
 | **ADR-007** | Strategi Triangulasi Mobile | `ACCEPTED` | Pada layar potret Android, gunakan *Compare Tray* (maks. 3 dokumen: *split* atas-bawah atau *swipe tabs*). |
+| **ADR-008** | Kalender Riil Mulai Pemilu 2024 & Siklus Q1–Q4 | `ACCEPTED` | Gunakan tanggal Gregorian riil (`YYYY-MM-DD`) mulai **14 Feb 2024** → Pelantikan **20 Okt 2024** → Pemilu **Feb 2029** → **20 Okt 2034**; laporan ekonomi/menteri mengikuti **Q1–Q4**. |

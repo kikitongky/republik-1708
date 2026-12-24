@@ -9,33 +9,33 @@
 
 ---
 
-## 1. Masalah Dasar: Paradoks 3.600 Hari vs. Ekonomi Perhatian
+## 1. Masalah Dasar: Paradoks ~3.900 Hari vs. Ekonomi Perhatian
 
-Dua periode kepresidenan di **Republik 1708** berlangsung selama **10 tahun**. Jika dimainkan hari demi hari secara manual dengan 4 blok waktu per hari, pemain harus melewati lebih dari **14.400 giliran keputusan**. Skala seperti itu akan membuat permainan melelahkan, penuh klik administratif kosong, dan kehilangan ketegangan dramatisnya.
+Perjalanan dari **Pemilu 2024 (14 Februari 2024)** hingga akhir masa jabatan 2 periode **(20 Oktober 2034)** mencakup **10 tahun masa jabatan aktif** (ditambah masa transisi 2024). Jika dimainkan hari demi hari secara manual dengan 4 blok waktu per hari, pemain harus melewati lebih dari **15.000 giliran keputusan**. Skala seperti itu akan membuat permainan melelahkan, penuh klik administratif kosong, dan kehilangan ketegangan dramatisnya.
 
 Sebaliknya, jika waktu langsung melompat per bulan atau per tahun seperti gim strategi makro biasa, permainan akan kehilangan identitas utamanya: **dilema ekonomi perhatian di meja Presiden**, di mana membaca satu berkas audit secara mendalam berarti membiarkan krisis lain membusuk pada sore harinya.
 
 ### Solusi Arsitektural: *Dynamic Temporal Zoom* (Zoom Waktu Adaptif)
 **Republik 1708** memecahkan paradoks tersebut dengan memisahkan **detak hitung mesin (*Simulation Tick*)** dari **pengalaman interaksi pemain (*Player Interaction Mode*)**:
 
-1. **Di balik layar**, mesin simulasi tetap berdetak setiap **1 hari kalender** agar rambatan kausalitas *Kelindan*, jeda pengiriman laporan daerah, dan pembusukan berkas bekerja secara organik.
-2. **Di layar pemain**, waktu tidak diputar manual hari demi hari. Waktu mengalir otomatis melewati hari-hari rutin, lalu **mengerem dan memperbesar skala (*zoom in*) menjadi Mode Hari Aktif 4 Blok** hanya ketika terjadi krisis, sidang strategis, negosiasi besar, atau ketika Presiden sendiri memutuskan untuk turun tangan mengintervensi jalannya pemerintahan.
+1. **Di balik layar**, mesin simulasi tetap berdetak setiap **1 hari kalender riil** agar rambatan kausalitas *Kelindan*, jeda pengiriman laporan daerah, dan pembusukan berkas bekerja secara organik.
+2. **Di layar pemain**, tanggal, hari, bulan, dan tahun tampil mengikuti **kalender Masehi (Gregorian) riil** mulai dari **14 Februari 2024** (*Pemilu 2024*), lengkap dengan siklus **Kuartal Q1–Q4** agar selaras dengan realitas pemerintahan dan pelaporan ekonomi Indonesia. Waktu mengalir otomatis melewati hari-hari rutin, lalu **mengerem (*zoom in*) menjadi Mode Hari Aktif 4 Blok** hanya ketika terjadi krisis, sidang strategis, negosiasi besar, atau intervensi Presiden.
 
 ---
 
-## 2. Hierarki Satuan Waktu Simulasi
+## 2. Hierarki Satuan Waktu Simulasi (Kalender Riil 2024–2034)
 
-Agar perhitungan mesin (*Kelindan*, *Birokrasi*, dan *Epistemik*) presisi dan mudah diuji oleh kontributor *open-source*, kalender **Republik 1708** menggunakan standar tahun simulasi **360 hari**:
+Kalender **Republik 1708** menggunakan **kalender Gregorian riil (365 hari; 366 hari pada tahun kabisat 2024, 2028, 2032)** agar selaras dengan siklus Pemilu, APBN, dan rilis laporan kuartalan Indonesia:
 
-| Satuan Waktu | Durasi | Fungsi dalam Mesin Simulasi |
+| Satuan Waktu | Durasi / Rentang | Fungsi dalam Mesin Simulasi |
 | :--- | :--- | :--- |
-| **1. *Tick* Harian (*Simulation Day*)** | **1 Hari Kalender** | Detak dasar mesin kausalitas. Menghitung pergeseran stok *Kelindan*, usia berkas (*dossier age*), jeda perjalanan informasi, dan progres eksekusi kebijakan. |
+| **1. *Tick* Harian (*Simulation Day*)** | **1 Hari Kalender Riil** | Detak dasar mesin kausalitas. Menghitung pergeseran stok *Kelindan*, usia berkas (*dossier age*), jeda perjalanan informasi, dan progres eksekusi kebijakan. |
 | **2. Blok Perhatian (*Attention Block*)** | **4 Blok / Hari Aktif** | Unit waktu mikro (*Pagi, Siang, Sore, Malam*) yang hanya aktif saat pemain masuk ke **Meja Hari Aktif**. |
-| **3. Siklus Bulanan (*Operational Month*)** | **30 Hari** | Siklus rutin pemerintahan: pencairan anggaran operasional, rilis survei berkala, laporan fiskal bulanan, dan pembaruan sentimen media sosial. |
-| **4. Siklus Triwulan (*Quarter*)** | **90 Hari** | Siklus evaluasi kinerja kementerian, masa sidang DPR, laporan audit berkala, dan peninjauan target pembangunan. |
-| **5. Tahun Anggaran (*Fiscal Year*)** | **360 Hari** (12 Bulan) | Siklus penuh APBN, pidato kenegaraan tahunan, akumulasi *Silent Systemic Drift*, dan evaluasi tahunan koalisi. |
-| **6. Satu Periode (*Presidential Term*)** | **1.800 Hari** (5 Tahun) | Siklus penuh masa jabatan sebelum menghadapi **Gerbang Pemilu Periode Kedua** di akhir Tahun ke-5. |
-| **7. Durasi Maksimal Permainan** | **3.600 Hari** (10 Tahun) | Batas konstitusional dua periode kepresidenan menuju *Diegetic Legacy Ending* (kecuali terjadi *Early Termination*). |
+| **3. Siklus Bulanan (*Calendar Month*)** | **28–31 Hari Riil** | Siklus rutin pemerintahan: pencairan anggaran operasional, rilis inflasi/survei bulanan, dan pembaruan sentimen media sosial. |
+| **4. Siklus Kuartalan (*Quarter* Q1–Q4)** | **Q1 (Jan–Mar), Q2 (Apr–Jun), Q3 (Jul–Sep), Q4 (Okt–Des)** | Siklus resmi **Laporan Ekonomi & Fiskal Menteri/BPS**, evaluasi serapan anggaran kementerian, masa sidang DPR, dan peninjauan target pembangunan. |
+| **5. Tahun Anggaran (*Fiscal Year*)** | **1 Jan – 31 Des** (365/366 Hari) | Siklus penuh APBN (Nota Keuangan disampaikan setiap **Agustus** menjelang HUT RI 17 Agustus), evaluasi tahunan koalisi, dan *Silent Systemic Drift*. |
+| **6. Masa Transisi Pemilu 2024** | **14 Feb 2024 – 19 Okt 2024** | Fase pasca-pemilu: pengumuman kabinet, janji kampanye, lobi koalisi, & serah terima kekuasaan. |
+| **7. Periode 1 & Periode 2** | **20 Okt 2024 – 20 Okt 2029** & **20 Okt 2029 – 20 Okt 2034** | Dua periode konstitusional (5 tahun + 5 tahun) dengan gerbang **Pemilu Periode Kedua (Februari 2029)** menuju *Diegetic Legacy Ending* (kecuali *Early Termination*). |
 
 ---
 
@@ -137,23 +137,28 @@ Kebijakan yang diteken Presiden tidak pernah mengubah variabel *Ground Truth* pa
 
 ---
 
-## 6. Peta Ritme 10 Tahun & Jangkar Kalender Institusional
+## 6. Peta Ritme 2024–2034 & Jangkar Kalender Institusional
 
-Agar perjalanan 10 tahun memiliki struktur dramatik yang terasa seperti memimpin negara sungguhan, kalender dibagi ke dalam empat fase besar dengan jangkar peristiwa rutin:
+Agar perjalanan dua periode memiliki struktur dramatik yang terasa seperti memimpin negara Indonesia sungguhan, kalender mengikuti tanggal riil dan dibagi ke dalam fase besar serta jangkar peristiwa rutin:
 
-### 6.1. Jangkar Rutin Sepanjang Tahun (360 Hari)
-* **Setiap Hari ke-1 Bulan (30 Hari sekali):** Rilis **Laporan Ringkas Ekonomi & Fiskal**, pembaruan **Dasbor Pelacak Janji Kabinet Bayangan**, dan rilis satu dari beberapa **Lembaga Survei** (masing-masing dengan metodologi dan biasnya sendiri).
-* **Setiap Hari ke-90 (Triwulan):** Evaluasi kinerja kementerian dan serapan anggaran; peluang bagi Presiden untuk mengevaluasi posisi menteri atau menghadapi tuntutan evaluasi dari partai koalisi.
-* **Hari ke-240 (Bulan ke-8 Tahunan):** **Pidato Kenegaraan & Nota Keuangan RAPBN**—momen strategis tahunan di mana Presiden menetapkan prioritas anggaran tahun berikutnya dan merakit pidato utama di hadapan parlemen serta publik.
+### 6.1. Jangkar Rutin Sepanjang Tahun (Kalender Riil Indonesia)
+* **Awal Setiap Bulan (Tanggal 1–5):** Rilis **Data Inflasi Bulanan**, pembaruan **Dasbor Pelacak Janji Kabinet Bayangan**, dan rilis salah satu **Lembaga Survei** (masing-masing dengan metodologi dan afiliasinya sendiri).
+* **Akhir Kuartal / Laporan Q1–Q4 (Menteri & BPS):**
+  * **Q1 (Jan–Mar)** — dirilis awal Mei (evaluasi kuartal awal & realisasi belanja modal).
+  * **Q2 (Apr–Jun)** — dirilis awal Agustus (evaluasi semester I & koreksi APBN berjalan).
+  * **Q3 (Jul–Sep)** — dirilis awal November (evaluasi ketahanan pangan/energi & daya beli jelang akhir tahun).
+  * **Q4 (Okt–Des) & Tahunan** — dirilis awal Februari tahun berikutnya (rapor kinerja penuh tahunan kementerian, pertumbuhan ekonomi, & defisit fiskal).
+* **16 Agustus (Tahunan, menjelang HUT RI 17 Agustus):** **Pidato Kenegaraan & Nota Keuangan RAPBN**—momen strategis tahunan di mana Presiden menetapkan prioritas anggaran tahun berikutnya di hadapan parlemen dan publik.
 
-### 6.2. Empat Fase Dramatik 10 Tahun Pemerintahan
+### 6.2. Lima Fase Dramatik (2024–2034)
 
-| Fase Pemerintahan | Rentang Waktu | Fokus Utama & Dinamika Waktu |
+| Fase Pemerintahan | Rentang Kalender Riil | Fokus Utama & Dinamika Waktu |
 | :--- | :--- | :--- |
-| **Fase I: Bulan Madu & Konsolidasi** | **Tahun 1 – Tahun 2** *(Hari 1 – 720)* | Utang budi kepada oligarki dan koalisi mulai ditagih; anggaran tahun pertama masih terkunci oleh warisan pemerintahan lama; krisis awal menguji ketajaman Presiden membaca bias laporan. |
-| **Fase II: Ujian Struktural & Friksi** | **Tahun 3 – Tahun 4** *(Hari 721 – 1.440)* | Dampak jangka menengah kebijakan mulai terasa; konflik agraria, ketegangan kartel migas/tambang, dan tekanan *Credibility Debt* memuncak; perang bocoran antarmenteri mulai bermunculan. |
-| **Fase III: Tahun Politik & Gerbang Pemilu** | **Tahun 5** *(Hari 1.441 – 1.800)* | Frekuensi *Auto-Interrupt* meningkat; koalisi dan media menuntut pembuktian janji kampanye; berakhir pada **Pemilu Periode Kedua** di Hari ke-1.800 yang menentukan apakah permainan berlanjut atau berakhir. |
-| **Fase IV: Warisan, Suksesi, & Bebek Lumpuh** | **Tahun 6 – Tahun 10** *(Hari 1.801 – 3.600)* | Beban pemilu berganti menjadi pertarungan warisan sejarah (*legacy*). Pada Tahun 8–10, frekuensi *slow-walking* meningkat karena birokrasi dan partai mulai menghitung calon penerus berikutnya. |
+| **Fase 0: Transisi Pemilu 2024** | **14 Feb 2024 – 19 Okt 2024** | Pasca-pemungutan suara Pemilu 2024: konsolidasi koalisi, lobi kursi menteri, penyusunan janji & program prioritas awal, serta serah terima dari pemerintahan sebelumnya. |
+| **Fase I: Bulan Madu & Konsolidasi** | **20 Okt 2024 – 20 Okt 2026** *(Tahun 1–2)* | Utang budi kepada oligarki dan koalisi mulai ditagih; APBN tahun pertama sebagian terkunci warisan lama; krisis awal menguji ketajaman membaca bias laporan. |
+| **Fase II: Ujian Struktural & Friksi** | **21 Okt 2026 – 20 Okt 2028** *(Tahun 3–4)* | Dampak jangka menengah kebijakan mulai terasa; konflik agraria, kartel migas/tambang, dan tekanan *Credibility Debt* memuncak; perang bocoran antarmenteri meningkat. |
+| **Fase III: Tahun Politik & Gerbang Pemilu 2029** | **21 Okt 2028 – 20 Okt 2029** *(Tahun 5)* | Frekuensi *Auto-Interrupt* meningkat; koalisi dan media menagih janji kampanye; memuncak pada **Pemilu Periode Kedua (Februari 2029)** dan pelantikan ulang (atau berakhir di periode pertama). |
+| **Fase IV: Warisan, Suksesi, & Bebek Lumpuh** | **20 Okt 2029 – 20 Okt 2034** *(Tahun 6–10)* | Fokus bergeser ke warisan sejarah (*legacy*). Pada 2032–2034, frekuensi *slow-walking* meningkat karena birokrasi dan partai mulai menghitung calon penerus pasca-2034. |
 
 ---
 
@@ -161,41 +166,42 @@ Agar perjalanan 10 tahun memiliki struktur dramatik yang terasa seperti memimpin
 
 Untuk menjamin permainan tidak terasa terlalu lambat ataupun terlalu terburu-buru, **Pengarah Peristiwa (*Event Director*)** mengatur kepadatan **Hari Aktif** menggunakan anggaran waktu per tahun:
 
-* **Kuota Hari Aktif Tahunan:** Sistem menargetkan **10 hingga 14 Hari Aktif per Tahun Simulasi** (sekitar **50 – 70 Hari Aktif** untuk satu periode 5 tahun, dan **100 – 140 Hari Aktif** untuk dua periode penuh 10 tahun).
-* **Masa Jeda Tenang (*Cooldown Window*):** Setelah pemain menyelesaikan sebuah **Hari Aktif** yang melelahkan, sistem memberikan jarak minimal **7 hingga 15 hari simulasi** sebelum memicu *Auto-Interrupt* non-darurat berikutnya, memberi ruang bagi kebijakan yang baru diputuskan untuk mulai bergerak di dalam mesin *Kelindan*.
+* **Kuota Hari Aktif Tahunan:** Sistem menargetkan **10 hingga 14 Hari Aktif per Tahun Kalender** (sekitar **50 – 70 Hari Aktif** untuk satu periode 5 tahun, dan **100 – 140 Hari Aktif** untuk dua periode penuh).
+* **Masa Jeda Tenang (*Cooldown Window*):** Setelah pemain menyelesaikan sebuah **Hari Aktif** yang melelahkan, sistem memberikan jarak minimal **7 hingga 15 hari kalender** sebelum memicu *Auto-Interrupt* non-darurat berikutnya, memberi ruang bagi kebijakan yang baru diputuskan untuk mulai bergerak di dalam mesin *Kelindan*.
 * **Kepadatan Krisis Dinamis:** Jika negara berada dalam stabilitas tinggi dan tata kelola bersih, hari-hari mengalir lebih tenang dengan fokus pada agenda pembangunan dan diplomasi. Sebaliknya, jika negara dilanda defisit kronis, represi aparat, dan *Credibility Debt* tinggi, krisis beruntun akan mempersempit masa jeda sehingga Presiden merasa benar-benar terkepung oleh keadaan.
 
 ---
 
 ## 8. Kontrak Teknis & Struktur Data Waktu (`/engine/clock`)
 
-Untuk memudahkan implementasi pada kode mesin simulasi, berikut adalah kontrak struktur data konseptual yang mengatur seluruh status waktu:
+Untuk memudahkan implementasi pada kode mesin simulasi (netral *tech stack*), berikut kontrak struktur data konseptual yang mengatur status waktu:
 
     TimeState:
-      total_days_elapsed: 412          # Hari ke-412 sejak pelantikan (Tahun 2, Bulan 2, Hari 22)
-      term: 1                          # 1 (Tahun 1-5) atau 2 (Tahun 6-10)
-      year: 2                          # 1 s.d. 10
-      month: 2                         # 1 s.d. 12 (masing-masing 30 hari)
-      day_of_month: 22                 # 1 s.d. 30
+      calendar_date: "2025-05-05"      # Format ISO YYYY-MM-DD (kalender Masehi riil, mulai 2024-02-14)
+      day_of_week: "SENIN"             # Dihitung otomatis dari kalender Gregorian
+      quarter: "Q2"                    # "Q1" (Jan-Mar) | "Q2" (Apr-Jun) | "Q3" (Jul-Sep) | "Q4" (Okt-Des)
+      phase: "TERM_1"                  # "TRANSITION_2024" | "TERM_1" | "TERM_2"
+      days_since_start: 446            # Integer hari sejak 2024-02-14
+      days_in_office: 197              # Integer hari sejak pelantikan 2024-10-20 (negatif saat transisi)
       mode: "ACTIVE_DAY"               # "STRATEGIC_FLOW" | "ACTIVE_DAY"
       flow_speed: 0                    # 0 (Paused), 1 (1x), 2 (2x)
       active_day_state:
         current_block: "SIANG"         # "PAGI" | "SIANG" | "SORE" | "MALAM"
-        remaining_au:
+        remaining_au:                  # Disembunyikan dari UI; ditampilkan sebagai 4 Slot Agenda/blok (U-2)
           PAGI: 0
           SIANG: 50
           SORE: 100
           MALAM: 100
-        next_day_morning_penalty: 0    # Potongan AU untuk Blok Pagi hari aktif berikutnya
+        next_day_morning_penalty_au: 0 # Potongan AU untuk Blok Pagi hari kalender berikutnya (U-8)
         overtime_streak: 0             # Jumlah hari aktif berturut-turut menggunakan Blok Malam
 
     ScheduledPipelineItem:
-      id: "pol_audit_migas_01"
-      type: "POLICY_EXECUTION"         # "EPISTEMIC_ARRIVAL" | "DOSSIER_DECAY" | "POLICY_EXECUTION" | "INSTITUTIONAL_ANCHOR"
-      start_day: 390
-      target_day: 435                  # Selesai dalam 45 hari simulasi
-      assigned_institution: "kementerian_esdm"
-      interrupt_on_complete: true      # Apakah memicu Auto-Interrupt saat target_day tercapai
+      id: "rpt_ekonomi_2025_q1"
+      type: "QUARTERLY_REPORT"         # "EPISTEMIC_ARRIVAL" | "DOSSIER_DECAY" | "POLICY_EXECUTION" | "QUARTERLY_REPORT" | "INSTITUTIONAL_ANCHOR"
+      start_date: "2025-04-01"
+      target_date: "2025-05-05"        # Rilis laporan Q1 2025
+      assigned_institution: "kementerian_keuangan"
+      interrupt_on_complete: true      # Apakah memicu Auto-Interrupt saat target_date tercapai
 
 ### Ringkasan Alur *Loop* Utama Mesin Waktu
 1. Jika `mode == "STRATEGIC_FLOW"` dan `flow_speed > 0`, mesin memajukan `total_days_elapsed += 1` setiap interval detik.

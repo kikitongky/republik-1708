@@ -68,8 +68,8 @@ Setiap hari pemerintahan dibagi ke dalam **4 Blok Waktu** (**Pagi**, **Siang**, 
 
 * **Konsekuensi Lembur Jam Malam (`U-8`):** Pemain dapat menggunakan **Blok Malam** untuk membaca dokumen mentah atau menyusun draf pidato sendirian. Penggunaan blok malam secara organik memangkas kapasitas slot agenda pada **Blok Pagi hari kalender berikutnya** sebesar 1:1 tanpa memerlukan bar kelelahan buatan. Jika hari kalender berikutnya berjalan dalam *Arus Kalender*, disposisi rutin hari itu ditangani oleh Sekretariat sesuai kepentingannya sendiri dan tercatat di Arsip.
 
-### 2.2. Skala Waktu 10 Tahun: Hari Aktif vs. Hari Simulasi Otomatis
-Sepuluh tahun masa jabatan mencakup **3.600 hari simulasi** (10 tahun × 360 hari kalender baku sesuai `Design_System_Waktu.md`). Untuk mencegah repetisi tanpa menghilangkan kedalaman simulasi harian:
+### 2.2. Skala Waktu 2024–2034: Hari Aktif vs. Hari Simulasi Otomatis
+Perjalanan sejak **Pemilu 2024 (14 Februari 2024)** hingga akhir batas dua periode (**20 Oktober 2034**) mengikuti **kalender Masehi riil** (365/366 hari per tahun, dengan siklus laporan ekonomi **Q1–Q4** sesuai `Design_System_Waktu.md`). Untuk mencegah repetisi tanpa menghilangkan kedalaman simulasi harian:
 * **Hari Simulasi Otomatis (Hari Reguler):** Pemerintahan berjalan secara otomatis berdasarkan kebijakan dan arahan yang sedang berlaku. Pemain menerima ringkasan perkembangan berkala dan dapat sewaktu-waktu menghentikan percepatan waktu apabila melihat sinyal anomali yang perlu diintervensi.
 * **Hari Aktif (Hari Krisis & Keputusan Strategis):** Ketika krisis meledak, jadwal negosiasi besar tiba, pembahasan RUU memasuki tahap kritis, atau Presiden memilih melakukan intervensi langsung, simulasi beralih ke mode rincian **4 Blok Harian** secara penuh.
 
