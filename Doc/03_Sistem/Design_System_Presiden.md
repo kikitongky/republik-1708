@@ -66,10 +66,10 @@ Setiap hari pemerintahan dibagi ke dalam **4 Blok Waktu** (**Pagi**, **Siang**, 
 | **Tindakan Eksekutif** | Memanggil menteri, memimpin rapat terbatas, meminta laporan pendalaman, menyampaikan pernyataan pers | **Sedang** (Mengonsumsi sebagian besar hingga satu blok waktu) |
 | **Tindakan Strategis** | Negosiasi koalisi atau oligarki, membedah audit khusus, merakit pidato kenegaraan, menangani krisis wilayah | **Tinggi** (Memakan satu hingga beberapa blok waktu) |
 
-* **Konsekuensi Lembur Jam Malam:** Pemain dapat menggunakan **Blok Malam** untuk membaca dokumen mentah atau menyusun draf pidato sendirian. Penggunaan blok malam secara organik memangkas kapasitas waktu pada **Blok Pagi** keesokan harinya tanpa memerlukan bar kelelahan buatan.
+* **Konsekuensi Lembur Jam Malam (`U-8`):** Pemain dapat menggunakan **Blok Malam** untuk membaca dokumen mentah atau menyusun draf pidato sendirian. Penggunaan blok malam secara organik memangkas kapasitas slot agenda pada **Blok Pagi hari kalender berikutnya** sebesar 1:1 tanpa memerlukan bar kelelahan buatan. Jika hari kalender berikutnya berjalan dalam *Arus Kalender*, disposisi rutin hari itu ditangani oleh Sekretariat sesuai kepentingannya sendiri dan tercatat di Arsip.
 
 ### 2.2. Skala Waktu 10 Tahun: Hari Aktif vs. Hari Simulasi Otomatis
-Sepuluh tahun masa jabatan mencakup sekitar 3.650 hari. Untuk mencegah repetisi tanpa menghilangkan kedalaman simulasi harian:
+Sepuluh tahun masa jabatan mencakup **3.600 hari simulasi** (10 tahun × 360 hari kalender baku sesuai `Design_System_Waktu.md`). Untuk mencegah repetisi tanpa menghilangkan kedalaman simulasi harian:
 * **Hari Simulasi Otomatis (Hari Reguler):** Pemerintahan berjalan secara otomatis berdasarkan kebijakan dan arahan yang sedang berlaku. Pemain menerima ringkasan perkembangan berkala dan dapat sewaktu-waktu menghentikan percepatan waktu apabila melihat sinyal anomali yang perlu diintervensi.
 * **Hari Aktif (Hari Krisis & Keputusan Strategis):** Ketika krisis meledak, jadwal negosiasi besar tiba, pembahasan RUU memasuki tahap kritis, atau Presiden memilih melakukan intervensi langsung, simulasi beralih ke mode rincian **4 Blok Harian** secara penuh.
 
@@ -248,7 +248,7 @@ Tidak semua dampak kebijakan langsung muncul sebagai berita utama atau demonstra
 
 ## 10. Prinsip Kausalitas & Jembatan dengan *Design System Kelindan*
 
-Untuk memastikan pengalaman di kursi Presiden selaras dengan mesin simulasi negara di balik layar, seluruh interaksi di dalam game mengikuti alur non-deterministik:
+Untuk memastikan pengalaman di kursi Presiden selaras dengan mesin simulasi negara di balik layar, seluruh interaksi di dalam game mengikuti alur **probabilistik-kontekstual** (terasa tidak pasti bagi pemain, namun tetap deterministik berbasis *seed* di dalam mesin untuk pengujian — lihat `Decision_Log.md` `C-5`):
 
 ```text
 Keputusan / Pemicu

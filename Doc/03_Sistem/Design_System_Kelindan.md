@@ -572,7 +572,9 @@ Ambang tidak selalu diketahui oleh Presiden maupun aktor lain.
 
 Salah satu identitas utama **Republik 1708** adalah pemisahan antara kondisi dunia yang sebenarnya dan informasi yang diketahui Presiden.
 
-Simulasi harus membedakan setidaknya lima lapisan.
+> **Sinkronisasi Kanonik (`C-6`):** Di dalam mesin simulasi, seluruh aliran epistemik menggunakan **satu pipa 5 tahap**: `Ground Truth` → `Observation` → `FilteredClaim` → `Artifact (Internal/Public)` → `PresidentialKnowledge`. Perbedaan antara *Informasi Lapangan*, *Informasi Institusional*, dan *Informasi Politik* di bawah ini direpresentasikan sebagai kategori saluran (`channel_type`) pada tahap `Observation` / `Artifact`, bukan lapisan mesin terpisah.
+
+Simulasi membedakan lima kategori berikut:
 
 ### 7.1. Ground Truth
 Kondisi objektif yang sedang berlangsung di dunia simulasi.
@@ -773,7 +775,7 @@ Arsitektur Kelindan dirancang untuk menghasilkan dunia simulasi yang:
 
 1. **Saling terhubung:** Keputusan pada satu domain dapat menghasilkan konsekuensi pada domain lain.
 2. **Dinamis:** Kondisi dunia terus berubah melalui interaksi aktor dan lingkungan.
-3. **Tidak deterministik:** Tindakan yang sama tidak selalu menghasilkan hasil yang sama.
+3. **Probabilistik-kontekstual (*seeded deterministic*):** Bagi pemain, tindakan yang sama tidak selalu menghasilkan hasil yang sama karena konteks dunia berubah; bagi penguji mesin, keadaan awal, keputusan, dan *seed* yang sama menghasilkan hasil identik (`C-5`).
 4. **Memiliki memori:** Peristiwa masa lalu dapat memengaruhi perilaku masa depan.
 5. **Memiliki otonomi:** Dunia tetap bergerak tanpa intervensi langsung Presiden.
 6. **Memiliki ketidakpastian epistemik:** Presiden tidak mengetahui seluruh kondisi dunia secara sempurna.

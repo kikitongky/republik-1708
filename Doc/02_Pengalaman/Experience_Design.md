@@ -4,12 +4,13 @@
 
 | Atribut | Nilai |
 | :--- | :--- |
-| Status | Draft 0.2 |
+| Status | Draft 0.3 (Tersinkron — Pra-Implementasi) |
 | Jenis | Experience Design & Interface Specification |
-| Keterkaitan | `Filosofi_design.md`, `World_Design.md`, `Design_System.md`, `Design_System_Presiden`, `Design_System_Birokrasi.md`, `Design_Kelindan.md`, `Design_System_Waktu.md` |
-| Tujuan | Menetapkan pengalaman pemain, prinsip interaksi, representasi dunia, dan bahasa antarmuka sebelum implementasi teknis |
+| Target Platform | Android (mesin inti lintas-platform untuk pengujian *headless*) |
+| Keterkaitan | `01_Fondasi/Filosofi_Design.md`, `01_Fondasi/World_Design.md`, `03_Sistem/Design_System.md`, `03_Sistem/Design_System_Presiden.md`, `03_Sistem/Design_System_Birokrasi.md`, `03_Sistem/Design_System_Kelindan.md`, `03_Sistem/Design_System_Waktu.md`, `04_Arsitektur_Dan_Keputusan/Decision_Log.md` |
+| Tujuan | Menetapkan pengalaman pemain, prinsip interaksi, representasi dunia, dan bahasa antarmuka sebelum spesifikasi teknis dan implementasi |
 
-Kata **harus** menandai aturan wajib. Kata **dapat** menandai pilihan. Aturan bertanda `[U-n]` adalah usulan yang menunggu persetujuan dan dirangkum di Bagian 14.
+Kata **harus** menandai aturan wajib. Kata **dapat** menandai pilihan. Status usulan `[U-1]`–`[U-11]` dan keputusan arsitektur dilacak terpusat di [Decision_Log.md](../04_Arsitektur_Dan_Keputusan/Decision_Log.md).
 
 ---
 
@@ -104,7 +105,7 @@ Antarmuka tidak boleh memberi label benar, palsu, jujur, atau berbohong. Pemain 
 
 ### 3.4. Triangulasi oleh Pemain
 
-- Pemain dapat menyandingkan dua atau tiga dokumen.
+- Pemain dapat menyandingkan dua atau tiga dokumen (pada layar potret Android, penyandingan dirancang melalui *Compare Tray*: tab geser cepat atau tampilan atas-bawah, tanpa memaksa 3 kolom sempit).
 - Pemain dapat menyematkan dokumen ke berkas perkara buatannya sendiri dan menulis catatan.
 - Sistem hanya menautkan rujukan eksplisit, seperti nomor surat atau lampiran.
 - Sistem tidak boleh menandai kontradiksi atau menyimpulkan hubungan sebab-akibat secara otomatis.
@@ -409,21 +410,20 @@ Hari pertama permainan berfungsi sebagai pengenalan di dalam dunia: serah terima
 
 ### 14.2. Masih Terbuka
 
-1. Platform sasaran utama: ponsel, desktop, atau web responsif.
-2. Teks artefak dibuat dari templat, model bahasa, atau gabungan.
+1. ~~Platform sasaran utama~~ → **Android** (diputuskan; inti mesin tetap lintas-platform untuk pengujian *headless*).
+2. Teks artefak dibuat dari templat, model bahasa, atau gabungan *(rekomendasi konsep: templat deterministik berbasis slot saat runtime)*.
 3. Seberapa besar variasi visual antarinstitusi pada prototipe.
 4. Cara mencegah repetisi konten sepanjang sepuluh tahun.
 5. Ritme Arus Kalender dan Hari Aktif untuk sesi main yang realistis, termasuk target durasi satu periode.
 
-### 14.3. Sinkronisasi Dokumen Lain
+### 14.3. Sinkronisasi Dokumen Lain (Telah Diterapkan)
 
-Jika usulan disetujui:
-
-| Dokumen | Perubahan |
+| Dokumen | Status Sinkronisasi |
 | :--- | :--- |
-| `Design_System_Waktu.md` | U-2, U-6, U-7, U-8; hapus "indikator suhu sosial" |
-| `README.md`, `Design_System_Presiden` | U-8 pada aturan lembur |
-| `Design_System_Birokrasi.md` | U-10; pemisahan atribut laporan terlihat dan tersembunyi |
+| `03_Sistem/Design_System_Waktu.md` | **Selesai** — `U-2`, `U-6`, `U-7`, `U-8`, `C-2`, `C-4`; "indikator suhu sosial" dihapus. |
+| `README.md`, `03_Sistem/Design_System.md`, `03_Sistem/Design_System_Presiden.md` | **Selesai** — `U-8` pada aturan lembur; `C-1` (3.600 hari); `C-5` (*seeded deterministic*); rename `.md`. |
+| `03_Sistem/Design_System_Birokrasi.md` | **Selesai** — `U-10`; pemisahan atribut laporan `public` vs `hidden`; `C-6` pipa kanonik. |
+| `03_Sistem/Design_System_Kelindan.md` | **Selesai** — `C-5` (*seeded deterministic*); `C-6` pemetaan pipa kanonik. |
 
 ---
 

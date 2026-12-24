@@ -683,26 +683,24 @@ Masalahnya adalah bagaimana informasi parsial menghasilkan pemahaman yang keliru
 
 Triangulasi bukan mekanisme untuk menemukan satu sumber yang selalu benar. Ia merupakan proses mengurangi ketidakpastian melalui perbandingan bukti.
 
-### 9.5. Atribut Data Laporan
+### 9.5. Atribut Data Laporan (Pemisahan `public` vs `hidden`)
 
-Setiap laporan yang dihasilkan mesin dapat memiliki parameter:
+Sesuai kontrak keadilan epistemik di `Experience_Design.md` §3.2 dan `U-10`, setiap artefak/laporan wajib memisahkan atribut yang **boleh terlihat pemain** dan atribut yang **hanya ada di dalam mesin**:
 
-| Field | Fungsi |
-| :--- | :--- |
-| `source_actor` | Aktor yang menyampaikan laporan |
-| `source_institution` | Institusi asal |
-| `observation_scope` | Wilayah atau sektor yang diamati |
-| `observation_time` | Waktu pengamatan |
-| `arrival_time` | Waktu informasi diterima Presiden |
-| `accuracy` | Ketepatan informasi |
-| `completeness` | Kelengkapan informasi |
-| `bias_direction` | Arah kecenderungan bias |
-| `confidence` | Tingkat keyakinan sumber |
-| `evidence` | Bukti yang mendasari laporan |
-| `manipulation_intent` | Ada atau tidaknya niat manipulasi |
-| `verification_status` | Status verifikasi informasi |
+| Kelompok | Field | Fungsi |
+| :--- | :--- | :--- |
+| **`public`** *(terlihat pemain)* | `source_actor`, `source_institution` | Pengirim dan jabatan/institusi asal |
+| **`public`** *(terlihat pemain)* | `document_time`, `arrival_time` | Tanggal dokumen dan tanggal diterima Presiden |
+| **`public`** *(terlihat pemain)* | `observation_scope`, `claimed_event_time` | Cakupan wilayah/sektor dan waktu kejadian menurut sumber |
+| **`public`** *(terlihat pemain)* | `confidence_tone`, `evidence_refs` | Nada keyakinan dalam kalimat & rujukan eksplisit dokumen lain |
+| **`hidden`** *(mesin saja)* | `true_event_time`, `true_observation_time` | Waktu kejadian dan pengumpulan data yang sebenarnya |
+| **`hidden`** *(mesin saja)* | `accuracy`, `completeness` | Ketepatan dan kelengkapan dibanding *Ground Truth* |
+| **`hidden`** *(mesin saja)* | `bias_direction`, `manipulation_intent` | Arah bias kepentingan dan ada/tidaknya niat manipulasi |
+| **`hidden`** *(mesin saja)* | `uncertainty_score`, `causal_links` | Skor ketidakpastian dan keterkaitan kausal antarperistiwa |
 
-Nilai tersebut dapat berubah sesuai kondisi simulasi.
+* Atribut `hidden` **dilarang keras bocor** ke UI melalui warna, ikon, urutan, atau label.
+* **`U-10`:** Teks artefak (baik dari templat maupun sumber lain) tidak boleh mengarang fakta yang tidak ada dalam data simulasi.
+* Nilai tersebut dapat berubah sesuai kondisi simulasi pada *artefak baru*; artefak yang sudah diterima Presiden bersifat tetap (*immutable*).
 
 ---
 

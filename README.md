@@ -32,7 +32,7 @@ Berbeda dengan game strategi konvensional yang memberi pemain pandangan mahatahu
 2. **Tanpa Bar Stres & Tanpa Bar Elektabilitas (*Zero-HUD*):**
    Tidak ada bar stres, bar fokus, atau angka kepuasan publik yang menempel di antarmuka. Tekanan psikologis dialami langsung di kepala pemain saat menghadapi puluhan berkas yang saling bertabrakan dalam jam kerja yang sempit. Untuk mengukur suhu publik, Presiden harus mengandalkan **rilis lembaga survei**, **percakapan media sosial**, dan **laporan tandingan masyarakat sipil**.
 3. **Perhatian adalah Sumber Daya Langka:**
-   Kekuasaan Presiden tertinggi, tetapi jam dalam sehari terbatas. Waktu dibagi ke dalam blok harian (*Pagi, Siang, Sore, Malam*). Membaca dokumen audit mentah memakan waktu besar, sedangkan mengandalkan ringkasan sekretaris hemat waktu tetapi sudah terfilter. Memaksakan lembur di blok *Malam* secara organik akan memangkas jatah waktu *Pagi* keesokan harinya.
+   Kekuasaan Presiden tertinggi, tetapi jam dalam sehari terbatas. Waktu dibagi ke dalam blok harian (*Pagi, Siang, Sore, Malam*). Membaca dokumen audit mentah memakan waktu besar, sedangkan mengandalkan ringkasan sekretaris hemat waktu tetapi sudah terfilter. Memaksakan lembur di blok *Malam* secara organik memangkas jatah slot *Pagi* pada **hari kalender berikutnya**.
 4. **Abai adalah Keputusan (*Active & Passive Negligence*):**
    Dunia terus berjalan saat pemain diam. Berkas yang tidak dibuka akan menumpuk dan bereskalasi menjadi krisis besar; menteri bertindak sesuai wataknya bila tidak diberi arahan; dan **penguasa kecil** di daerah (bupati/komandan lokal) mengisi kekosongan kekuasaan. Pemain juga dapat memilih **pengabaian aktif** yang bersifat remeh maupun satir untuk membakar waktu—seperti *masuk kamar mandi dan mencukur bulu*, *memberi makan ikan di kolam istana*, atau *tidur siang* di tengah laporan banjir bandang atau konflik tambang. Log aktivitas santai istana ini tercatat diam-diam dan dapat bocor menjadi skandal empati publik.
 
@@ -112,7 +112,20 @@ Masyarakat Republik 1708 tidak homogen, melainkan terbagi dalam lapisan kelas de
 
 ---
 
-## 9. Prinsip Pengembangan *Open-Source* & Lisensi
+## 9. Peta Dokumentasi & Status Kematangan
+
+Proyek ini masih berada di tahap **pra-implementasi** (mematangkan rancangan konsep sebelum menentukan *tech stack* atau mulai *coding*). Target platform utama adalah **Android** dengan inti mesin simulasi lintas-platform.
+
+Untuk melacak dokumen mana yang sudah solid, konflik yang sudah disinkronkan, dan spesifikasi teknis yang masih kurang:
+
+* **[Doc/README.md](./Doc/README.md)** — Indeks utama, pohon dokumentasi, & status kematangan semua dokumen.
+* **[Doc/04_Arsitektur_Dan_Keputusan/Decision_Log.md](./Doc/04_Arsitektur_Dan_Keputusan/Decision_Log.md)** — Resolusi konflik (`C-1`–`C-7`), usulan desain (`U-1`–`U-11`), & `ADR-001`–`ADR-007`.
+* **[Doc/04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md](./Doc/04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md)** — Tinjauan arsitektur konsep (*stack-agnostic*).
+* **[Doc/05_Spesifikasi/README.md](./Doc/05_Spesifikasi/README.md)** — Daftar dokumen spesifikasi P0–P2 yang masih perlu dibuat.
+
+---
+
+## 10. Prinsip Pengembangan *Open-Source* & Lisensi
 
 Proyek ini dirancang agar terpisah antara **logika mesin simulasi** dan **data skenario/konten** sehingga kontributor dapat menambahkan kasus baru, tokoh baru, draf kebijakan, maupun cabang peristiwa tanpa harus merombak mesin utama.
 

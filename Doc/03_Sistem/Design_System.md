@@ -1,8 +1,10 @@
 # DESIGN SYSTEM: SIMULATOR PRESIDEN REPUBLIK 1708
 
-**Jenis Dokumen:** Master Game Design System (Konseptual & Sistemik)  
+**Jenis Dokumen:** Ringkasan Eksekutif Sistem Desain (*Executive Summary & Master Overview*)  
 **Sifat Proyek:** Open-Source / Gotong Royong  
 **Pendekatan Desain:** Epistemic Simulation, Narrative-Systemic, & Zero-HUD
+
+> **Catatan Hirarki (`C-7`):** Dokumen ini berfungsi sebagai **ringkasan gambaran besar** untuk pembaca baru dan kontributor. Aturan rinci yang mengikat berada di [Experience_Design.md](../02_Pengalaman/Experience_Design.md), dokumen subsistem di folder `03_Sistem/`, serta [Decision_Log.md](../04_Arsitektur_Dan_Keputusan/Decision_Log.md).
 
 ---
 
@@ -44,7 +46,7 @@ Meja kerja Presiden adalah pusat kendali sekaligus ruang filter persepsi. Waktu 
   * **Laporan Intelijen:** Memberikan akses informasi lapangan yang lebih dalam, tetapi cenderung membesar-besarkan ancaman keamanan demi memperluas wewenang dan anggaran operasi.
   * **Dokumen Mentah & Audit Independen:** Mengungkap gambaran paling mendekati kenyataan, tetapi menguras porsi waktu harian dalam jumlah besar.
 * **Pembusukan Berkas (*Dossier Decay*):** Laporan yang dibiarkan tidak dibuka tidak akan hilang, melainkan naik tingkat menjadi krisis terbuka yang jauh lebih sulit dan mahal untuk diredam.
-* **Lembur Jam Malam:** Pemain dapat menggunakan waktu *Malam* untuk membedah berkas sendirian, dengan konsekuensi praktis berkurangnya jatah waktu *Pagi* pada hari berikutnya.
+* **Lembur Jam Malam (`U-8`):** Pemain dapat menggunakan waktu *Malam* untuk membedah berkas sendirian, dengan konsekuensi praktis berkurangnya jatah slot *Pagi* pada **hari kalender berikutnya** secara 1:1.
 * **Pengabaian Aktif & Absurditas Satir:** Selain menunda berkas, Presiden memiliki pilihan tindakan privat yang remeh atau absurd di tengah krisis berat—misalnya saat masuk laporan banjir bandang yang menewaskan belasan orang, kebakaran hutan, atau konflik tambang granit, pemain dapat memilih opsi *"ke kamar mandi dan mencukur bulu"*, *"memberi makan ikan di kolam istana"*, atau *"tidur siang"*. Pilihan ini berfungsi untuk membuang blok waktu secara sengaja, menghadirkan komedi gelap atas matinya empati penguasa, serta tersimpan diam-diam di catatan istana yang sewaktu-waktu dapat bocor ke media sosial.
 
 ---

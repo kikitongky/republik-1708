@@ -46,14 +46,15 @@ Selama permainan berlangsung, antarmuka waktu bergerak di antara dua mode operas
     [MODE A: ARUS KALENDER PEMERINTAHAN (Strategic Flow)]
      Waktu berjalan otomatis (1 Hari = 1-2 detik | Pause / 1x / 2x / Lompat ke Agenda)
      - Mesin Kelindan & Birokrasi berdetak tiap hari di latar belakang
-     - Potongan berita, memo ringan, & indikator suhu sosial mengalir di meja
+     - Potongan berita, memo ringan, & permintaan audiensi mengalir di meja (tanpa meter suhu sosial)
             │
             ├──> Pemicu Rem Otomatis (Krisis / Deadline Berkas / Jadwal Rapat)
             ├──> Atau Pemain menekan tombol [INTERVENSI / MASUK MEJA KERJA]
             ▼
     [MODE B: MEJA HARI AKTIF (Tactical 4-Block Mode)]
-     Waktu kalender berhenti (Paused) -> Pemain membelanjakan kapasitas blok:
-     [PAGI: 100 AU] -> [SIANG: 100 AU] -> [SORE: 100 AU] -> [MALAM: 100 AU Opsional]
+     Waktu kalender berhenti (Paused) -> Pemain membelanjakan slot agenda harian:
+     [PAGI: 4 Slot] -> [SIANG: 4 Slot] -> [SORE: 4 Slot] -> [MALAM: 4 Slot Opsional]
+     (Catatan mesin internal: 1 Slot Agenda = 25 AU; satuan AU tidak ditampilkan ke pemain)
             │
             ├──> Setelah blok hari selesai (atau pemain klik [AKHIRI HARI AKTIF])
             ▼
@@ -63,7 +64,8 @@ Selama permainan berlangsung, antarmuka waktu bergerak di antara dua mode operas
 Digunakan untuk melewati hari-hari administratif biasa tanpa membebani pemain dengan klik berulang:
 * **Kecepatan Putar:** Pemain dapat menjeda (*Pause*), menjalankan kecepatan normal (`1x` = ~1,5 detik per hari simulasi), kecepatan cepat (`2x` = ~0,6 detik per hari), atau menekan **Lompat ke Agenda/Peristiwa Berikutnya** (*Skip to Next Event*).
 * **Aktivitas Latar Belakang:** Pada setiap detak hari (`Day + 1`), kementerian menjalankan kebijakan yang sudah disetujui, *Penguasa Kecil* di daerah mengelola wilayahnya, pasar merespons harga energi/pangan, dan *Kabinet Bayangan* memantau janji kampanye.
-* **Umpan Diegetik Berjalan:** Saat kalender mengalir, kliping berita, ringkasan mingguan Sekretaris Kabinet, dan perkembangan proyek muncul secara non-intrusif di sudut meja kerja agar pemain tetap merasakan denyut negara.
+* **Umpan Diegetik Berjalan:** Saat kalender mengalir, kliping berita, ringkasan mingguan Sekretaris Kabinet, dan perkembangan proyek muncul secara non-intrusif di sudut meja kerja agar pemain tetap merasakan denyut negara tanpa meter skor atau suhu sosial.
+* **Disposisi Singkat (`U-6`):** Di mode ini pemain dapat memberi disposisi singkat pada berkas masuk hanya berdasarkan ringkasan (*teruskan ke menteri*, *tunda*, atau *jadwalkan*) tanpa membuka Hari Aktif. Membuka isi penuh, menyelidiki, dan memutuskan sendiri tetap membutuhkan Hari Aktif.
 
 ### 3.2. Mode B: Meja Hari Aktif (*Tactical 4-Block Mode*)
 Digunakan saat Presiden harus mengambil keputusan strategis atau menangani krisis secara langsung:
@@ -81,28 +83,28 @@ Untuk memastikan pemain tidak pernah melewatkan momen krusial saat **Arus Kalend
 
 ## 4. Ekonomi Perhatian & Matematika Blok Harian
 
-Di dalam **Meja Hari Aktif**, setiap hari dibagi menjadi **4 Blok Waktu** yang diukur menggunakan **Unit Perhatian (*Attention Units* / AU)** agar tindakan kecil dan besar memiliki biaya yang proporsional.
+Di dalam **Meja Hari Aktif**, setiap hari dibagi menjadi **4 Blok Waktu** yang diukur di dalam mesin menggunakan **Unit Perhatian (*Attention Units* / AU)**. Sesuai keputusan **`U-2`**, satuan AU **disembunyikan** dari antarmuka pemain dan ditampilkan sebagai **4 Slot Agenda** per blok (`1 Slot = 25 AU`).
 
 ### 4.1. Kapasitas Empat Blok Waktu
 
 | Blok Waktu | Kapasitas Dasar | Karakteristik & Aturan Mekanik |
 | :--- | :--- | :--- |
-| **Pagi** | **100 AU** *(dapat berkurang akibat lembur)* | Penyaringan memo awal dari Sekretaris Kabinet, pembacaan ringkasan berita, dan penetapan arah harian. |
-| **Siang** | **100 AU** | Waktu utama rapat terbatas antarkementerian, pemanggilan pakar/aktivis, dan negosiasi dengan DPR/oligarki. |
-| **Sore** | **100 AU** | Eksekusi arahan teknis, pengarahan aparat/intelijen, dan penyampaian pidato atau pernyataan pers. |
-| **Malam (Lembur)** | **100 AU** *(Opsional)* | Waktu tambahan bagi Presiden untuk membedah audit mentah atau menulis pidato sendirian. **Memakai AU Malam akan memotong kapasitas Blok Pagi hari aktif berikutnya sebesar 1:1** (misal: lembur 60 AU malam ini membuat Blok Pagi besok hanya memiliki 40 AU), disertai penurunan ketajaman pembacaan detail pada memo. |
+| **Pagi** | **4 Slot** *(100 AU internal; dapat berkurang akibat lembur)* | Penyaringan memo awal dari Sekretaris Kabinet, pembacaan ringkasan berita, dan penetapan arah harian. |
+| **Siang** | **4 Slot** *(100 AU internal)* | Waktu utama rapat terbatas antarkementerian, pemanggilan pakar/aktivis, dan negosiasi dengan DPR/oligarki. |
+| **Sore** | **4 Slot** *(100 AU internal)* | Eksekusi arahan teknis, pengarahan aparat/intelijen, dan penyampaian pidato atau pernyataan pers. |
+| **Malam (Lembur)** | **4 Slot Opsional** *(100 AU internal)* | Waktu tambahan bagi Presiden untuk membedah audit mentah atau menulis pidato sendirian. **Memakai slot Malam akan memotong kapasitas Blok Pagi hari kalender berikutnya sebesar 1:1** (`U-8`, misal: lembur 2 slot malam ini membuat Blok Pagi besok hanya memiliki 2 slot). Tidak ada penalti pengurangan ketajaman pembacaan memo tersembunyi (`C-4`). Jika hari kalender berikutnya berjalan di *Arus Kalender*, disposisi rutin hari itu ditangani Sekretariat sesuai kepentingannya sendiri dan tercatat di Arsip. |
 
 ### 4.2. Klasifikasi Biaya Tindakan (*Action Cost Tiers*)
 Pemain dapat menggabungkan beberapa tindakan ringan dalam satu blok, atau menghabiskan satu hingga dua blok penuh untuk manuver berat:
 
 | Tingkat Tindakan | Biaya Waktu | Contoh Aktivitas di Meja Presiden |
 | :--- | :--- | :--- |
-| **1. Administratif** | **25 AU** *(¼ Blok)* | Membaca ringkasan memo Seskab, menandatangani disposisi rutin, menyetujui jadwal seremonial, atau melakukan aktivitas santai satir (*memberi makan ikan di kolam istana*). |
-| **2. Eksekutif** | **50 AU** *(½ Blok)* | Memanggil 1 menteri teknis, meminta laporan pendalaman tertulis, menginstruksikan pantauan intelijen, atau menggelar konferensi pers singkat. |
-| **3. Strategis** | **100 AU** *(1 Blok Penuh)* | Uji silang lintas lembaga dalam satu meja, negosiasi alot dengan ketua partai/taipan oligarki, merakit pidato kenegaraan lengkap, atau membedah dokumen audit mentah. |
-| **4. Penanganan Krisis / Lapangan** | **150 – 200 AU** *(1½ – 2 Blok)* | Memimpin komando penanganan bencana nasional secara langsung, negosiasi konflik wilayah berdarah, atau melakukan verifikasi lapangan mendadak tanpa protokol seremonial. |
+| **1. Administratif** | **1 Slot** *(25 AU internal / ¼ Blok)* | Membaca ringkasan memo Seskab, menandatangani disposisi rutin, menyetujui jadwal seremonial, atau melakukan aktivitas santai satir (*memberi makan ikan di kolam istana*). |
+| **2. Eksekutif** | **2 Slot** *(50 AU internal / ½ Blok)* | Memanggil 1 menteri teknis, meminta laporan pendalaman tertulis, menginstruksikan pantauan intelijen, atau menggelar konferensi pers singkat. |
+| **3. Strategis** | **4 Slot** *(100 AU internal / 1 Blok Penuh)* | Uji silang lintas lembaga dalam satu meja, negosiasi alot dengan ketua partai/taipan oligarki, merakit pidato kenegaraan lengkap, atau membedah dokumen audit mentah. |
+| **4. Penanganan Krisis / Lapangan** | **6 – 8 Slot** *(150 – 200 AU internal / 1½ – 2 Blok)* | Memimpin komando penanganan bencana nasional secara langsung, negosiasi konflik wilayah berdarah, atau melakukan verifikasi lapangan mendadak tanpa protokol seremonial. |
 
-> **Catatan Desain:** Ketika sisa AU di blok berjalan tidak mencukupi untuk tindakan berikutnya (misalnya tersisa 25 AU di blok *Pagi*, lalu pemain memilih tindakan *Eksekutif* 50 AU), waktu otomatis bergeser melintasi batas blok ke *Siang* dan memotong sisa biaya dari blok *Siang*.
+> **Catatan Desain:** Ketika sisa slot di blok berjalan tidak mencukupi untuk tindakan berikutnya (misalnya tersisa 1 slot di blok *Pagi*, lalu pemain memilih tindakan *Eksekutif* 2 slot), waktu otomatis bergeser melintasi batas blok ke *Siang* dan memotong sisa biaya dari blok *Siang*.
 
 ---
 
@@ -119,7 +121,7 @@ Peristiwa di dunia nyata tidak seketika muncul di meja Presiden pada hari yang s
 ### 5.2. Pembusukan Berkas (*Dossier Decay & Time-to-Live*)
 Setiap berkas laporan yang masuk memiliki masa berlaku (*Time-to-Live* / TTL dalam satuan hari simulasi):
 * **Fase Hijau (Hari ke-1 s.d. ke-7):** Masalah masih terlokalisasi; biaya waktu dan politik untuk menyelesaikannya relatif rendah.
-* **Fase Kuning (Hari ke-8 s.d. ke-21):** Masalah mulai merambat ke sektor lain; muncul tekanan media sosial, dan aktor lokal mulai mengambil inisiatif sendiri.
+* **Fase Kuning (Hari ke-8 s.d. ke-21):** Masalah mulai merambat ke sektor lain; muncul tekanan media sosial, dan aktor lokal mulai mengambil inisiatif sendiri. Sebelum berkas masuk fase merah, **Sekretariat mengirim pengingat (`U-7`)** di *Arus Kalender* tanpa menghentikan waktu (pengingat dapat terlambat sesuai perilaku Sekretariat, tetapi tetap tercatat di daftar berkas tertunda).
 * **Fase Merah / Eskalasi (Lewat Tenggat TTL):** Berkas berubah menjadi krisis terbuka (demonstrasi meluas, pemogokan distribusi, atau korban jiwa jatuh) dan memicu **Auto-Interrupt** yang memaksa Presiden masuk ke **Meja Hari Aktif** dengan pilihan yang jauh lebih mahal.
 
 ### 5.3. Jeda Pipa Implementasi Kebijakan (*Policy Lead Time*)
