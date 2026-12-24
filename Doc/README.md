@@ -23,6 +23,7 @@ Doc/
 │   ├── Design_System_Presiden.md              # Mekanika kepresidenan, pidato, Credibility Debt
 │   ├── Design_System_Waktu.md                 # Kalender riil 2024–2034, Q1–Q4, slot agenda, lag
 │   ├── Design_System_Birokrasi.md             # Aktor, organisasi, pipa kebijakan, & epistemik
+│   ├── Design_System_Karakter.md              # Daftar lengkap menteri, DPR, MA/MK, independen, sipil
 │   ├── Design_System_Kelindan.md              # Jaringan kausalitas, 5 rantai domino, feedback loops
 │   ├── Design_System_Sosial.md                # Stratifikasi kelas RI, bansos, BPJS, Warga Tetap
 │   ├── Design_System_Ekonomi.md               # APBN, Q1–Q4, migas, pangan, cukai, tambang
@@ -54,6 +55,7 @@ Doc/
 | [03_Sistem/Design_System_Presiden.md](./03_Sistem/Design_System_Presiden.md) | `SOLID` | Kalender riil **2024–2034**, `U-8`, dan *seeded determinism* (`C-5`). |
 | [03_Sistem/Design_System_Waktu.md](./03_Sistem/Design_System_Waktu.md) | `SOLID` | Kalender Masehi riil mulai **14 Feb 2024**, siklus **Q1–Q4**, 4 slot agenda (`U-2`), `U-6`/`U-7`/`U-8`. |
 | [03_Sistem/Design_System_Birokrasi.md](./03_Sistem/Design_System_Birokrasi.md) | `PARTIAL` | Atribut laporan dipisah `public` vs `hidden` (`U-10`); butuh skema numerik di `05_Spesifikasi/`. |
+| [03_Sistem/Design_System_Karakter.md](./03_Sistem/Design_System_Karakter.md) | `DRAFT` | Draft 0.1 peta lengkap karakter (Ring 1, 17 kementerian, DPR, MK/MA, 11 lembaga independen, TNI/Polri/BIN, oligarki, pemda, sipil, *Warga Tetap*). |
 | [03_Sistem/Design_System_Kelindan.md](./03_Sistem/Design_System_Kelindan.md) | `PARTIAL` | Tersinkron `C-5` & pipa kanonik `C-6`; butuh kamus variabel numerik & ambang di `05_Spesifikasi/`. |
 | [03_Sistem/Design_System_Sosial.md](./03_Sistem/Design_System_Sosial.md) | `DRAFT` | Draft 0.1 berbasis realitas RI (kelas, bansos, *social learning*, *Warga Tetap*). |
 | [03_Sistem/Design_System_Ekonomi.md](./03_Sistem/Design_System_Ekonomi.md) | `DRAFT` | Draft 0.1 berbasis APBN RI & **Q1–Q4** (migas, pangan, cukai, tambang). |
