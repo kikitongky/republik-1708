@@ -124,7 +124,9 @@ Terhubung langsung dengan tiga lingkaran utama di `Design_System_Kelindan.md`:
 
 ## 7. Utang Sejarah HAM Masa Lalu
 
-Kasus pelanggaran HAM berat masa lalu (pembantaian massal, penghilangan paksa, tragedi reformasi) tetap terbuka di memori kolektif korban, aktivis, dan dunia internasional. Menunda atau mengabaikannya terus menjadi amunisi kritik di **Dasbor Kabinet Bayangan** dan forum internasional; membukanya memicu perlawanan keras dari elite militer/politik warisan rezim lama.
+Kasus pelanggaran HAM berat masa lalu (1965, Petrus, Tanjung Priok, Talangsari, DOM Aceh, penculikan aktivis 1997–1998, Trisakti/Semanggi/Mei 98, Sampit/Poso/Ambon, Wamena/Wasior/Paniai, Munir) tetap terbuka di memori kolektif korban, aktivis, dan dunia internasional. Menunda atau mengabaikannya terus menjadi amunisi kritik di **Dasbor Kabinet Bayangan** dan forum internasional; membukanya memicu perlawanan keras dari elite militer/politik warisan rezim lama.
+
+> Rincian mekanik trauma antar-generasi, eksploitasi *"hantu masa lalu"*, dan integrasi *Kelindan*-nya berada di [Design_System_HAM_Trauma_Kolektif.md](./Design_System_HAM_Trauma_Kolektif.md).
 
 ---
 

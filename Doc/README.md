@@ -36,6 +36,7 @@ Doc/
 │   ├── Design_System_Kebudayaan.md            # ABS, patronase, adat, agama, seni, satire
 │   ├── Design_System_Ekologi_Agraria.md       # Tambang, sawit, AMDAL, karhutla, banjir, tanah ulayat
 │   ├── Design_System_Hukum_Keamanan.md        # Polri, TNI, BIN, BSSN, Bakamla, PPATK, lawfare, Kelindan
+│   ├── Design_System_HAM_Trauma_Kolektif.md   # Sejarah HAM (65, 98, Talangsari, Wamena, Sampit), trauma kolektif
 │   ├── Design_System_Media_Informasi.md       # Pers, konglomerasi media, buzzer, survei, bocoran
 │   ├── Design_System_Geopolitik_Diplomasi.md  # G20, ASEAN, COP, PBB, kunjungan & tamu negara
 │   └── Design_System_Pendidikan_Kesehatan.md  # UKT/SPP, guru honorer, 3T, BPJS, stunting, obat
@@ -72,6 +73,7 @@ Doc/
 | [03_Sistem/Design_System_Kebudayaan.md](./03_Sistem/Design_System_Kebudayaan.md) | `DRAFT` | Draft 0.1 (ABS, patronase, adat, agama, seni, satire). |
 | [03_Sistem/Design_System_Ekologi_Agraria.md](./03_Sistem/Design_System_Ekologi_Agraria.md) | `DRAFT` | Draft 0.1 (tambang, sawit, AMDAL, karhutla/banjir musiman, konflik agraria). |
 | [03_Sistem/Design_System_Hukum_Keamanan.md](./03_Sistem/Design_System_Hukum_Keamanan.md) | `SOLID` | Draft 0.2 — arsitektur Polri/TNI/BIN/BSSN/Bakamla/PPATK/KPK/Komnas HAM, mekanik alat negara Presiden, & integrasi penuh *Kelindan*. |
+| [03_Sistem/Design_System_HAM_Trauma_Kolektif.md](./03_Sistem/Design_System_HAM_Trauma_Kolektif.md) | `DRAFT` | Draft 0.1 — katalog luka sejarah HAM RI (kolonial, 1965, Petrus, Priok, Talangsari, DOM Aceh, 1997–1998, Sampit/Poso/Ambon, Wamena, Munir), belahan generasi, mekanik *"hantu masa lalu"*, & *Kelindan*. |
 | [03_Sistem/Design_System_Media_Informasi.md](./03_Sistem/Design_System_Media_Informasi.md) | `SOLID` | Draft 0.2 — dinamika pers (dibeli/iklan/ditekan/dibredel), **5 medsos (Instagram, YouTube, X, Threads, TikTok)**, & amplifikasi lintas-platform. |
 | [03_Sistem/Design_System_Geopolitik_Diplomasi.md](./03_Sistem/Design_System_Geopolitik_Diplomasi.md) | `DRAFT` | Draft 0.1 (G20, ASEAN, COP, PBB, kunjungan & tamu negara, *away-from-desk vacuum*). |
 | [03_Sistem/Design_System_Pendidikan_Kesehatan.md](./03_Sistem/Design_System_Pendidikan_Kesehatan.md) | `DRAFT` | Draft 0.1 (UKT/SPP, guru honorer, 3T, BPJS, stunting, harga obat/pembalut). |

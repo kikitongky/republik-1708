@@ -41,7 +41,7 @@
 | **Birokrasi & Epistemik** | [Design_System_Birokrasi.md](./Design_System_Birokrasi.md) | Pipa kanonik 5 tahap (`C-6`), *public* vs *hidden*, *slow-walking*, *override*. |
 | **Kausalitas** | [Design_System_Kelindan.md](./Design_System_Kelindan.md) | Jaringan stok-aliran, 5 rantai domino, *feedback loops*, determinisme *seed*. |
 | **Karakter & Aktor** | [Design_System_Karakter.md](./Design_System_Karakter.md) & [Karakter/](./Karakter/) | Hub & 7 folder profil karakter spesifik per bidang (eksekutif s.d. *Warga Tetap*). |
-| **Domain Indonesia** | `Sosial`, `Ekonomi`, `Politik`, `Kebudayaan`, `Ekologi_Agraria`, `Hukum_Keamanan`, `Imigrasi`, `Media_Informasi`, `Geopolitik_Diplomasi`, `Pendidikan_Kesehatan`, `Daerah` | Spesifikasi tematik di folder `03_Sistem/` (lihat indeks [Doc/README.md](../README.md)). |
+| **Domain Indonesia** | `Sosial`, `Ekonomi`, `Politik`, `Kebudayaan`, `Ekologi_Agraria`, `Hukum_Keamanan`, `HAM_Trauma_Kolektif`, `Imigrasi`, `Media_Informasi`, `Geopolitik_Diplomasi`, `Pendidikan_Kesehatan`, `Daerah` | Spesifikasi tematik di folder `03_Sistem/` (lihat indeks [Doc/README.md](../README.md)). |
 
 ---
 
