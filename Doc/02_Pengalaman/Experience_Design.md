@@ -4,10 +4,11 @@
 
 | Atribut | Nilai |
 | :--- | :--- |
-| Status | Draft 0.3 (Tersinkron — Pra-Implementasi) |
+| Status | Draft 0.4 (Tersinkron Penuh — Pra-Implementasi) |
 | Jenis | Experience Design & Interface Specification |
-| Target Platform | Android (mesin inti lintas-platform untuk pengujian *headless*) |
-| Keterkaitan | `01_Fondasi/Filosofi_Design.md`, `01_Fondasi/World_Design.md`, `03_Sistem/Design_System.md`, `03_Sistem/Design_System_Presiden.md`, `03_Sistem/Design_System_Birokrasi.md`, `03_Sistem/Design_System_Kelindan.md`, `03_Sistem/Design_System_Waktu.md`, `04_Arsitektur_Dan_Keputusan/Decision_Log.md` |
+| Target Platform | Android (Pasar Indonesia; mesin inti lintas-platform untuk pengujian *headless*) |
+| Kalender | Kalender Masehi riil mulai Pemilu 2024 (**14 Feb 2024 – 20 Okt 2034**) dengan laporan **Q1–Q4** (`ADR-008`) |
+| Keterkaitan | `01_Fondasi/Filosofi_Design.md`, `01_Fondasi/World_Design.md`, `03_Sistem/Design_System.md`, `03_Sistem/Design_System_Presiden.md`, `03_Sistem/Design_System_Waktu.md`, `03_Sistem/Design_System_Birokrasi.md`, `03_Sistem/Design_System_Karakter.md`, `03_Sistem/Design_System_Kelindan.md`, `03_Sistem/Design_System_Sosial.md`, `03_Sistem/Design_System_Ekonomi.md`, `03_Sistem/Design_System_Politik.md`, `03_Sistem/Design_System_Kebudayaan.md`, `03_Sistem/Design_System_Ekologi_Agraria.md`, `03_Sistem/Design_System_Hukum_Keamanan.md`, `03_Sistem/Design_System_Media_Informasi.md`, `03_Sistem/Design_System_Geopolitik_Diplomasi.md`, `03_Sistem/Design_System_Pendidikan_Kesehatan.md`, `04_Arsitektur_Dan_Keputusan/Decision_Log.md` |
 | Tujuan | Menetapkan pengalaman pemain, prinsip interaksi, representasi dunia, dan bahasa antarmuka sebelum spesifikasi teknis dan implementasi |
 
 Kata **harus** menandai aturan wajib. Kata **dapat** menandai pilihan. Status usulan `[U-1]`–`[U-11]` dan keputusan arsitektur dilacak terpusat di [Decision_Log.md](../04_Arsitektur_Dan_Keputusan/Decision_Log.md).
@@ -162,7 +163,11 @@ Mencari, membandingkan, melihat riwayat kebijakan dan keputusan, menghubungkan d
 
 ### 5.5. Media dan Ruang Publik
 
-Koran, televisi, portal, media sosial, survei, pernyataan organisasi, editorial, dan respons atas pidato. Media adalah aktor dengan karakter, kepentingan, keterbatasan, dan pengaruh.
+Koran, televisi, portal berita, pers independen/lokal, survei, pernyataan organisasi, editorial, respons atas pidato, serta **5 platform media sosial** (**X, TikTok, Instagram, Threads, YouTube**) sesuai `Design_System_Media_Informasi.md`.
+
+- **Pers sebagai aktor:** Outlet media memiliki kepemilikan dan model bisnis; dapat **"dibeli"** (akuisisi konglomerat/belanja iklan negara), dibatasi aksesnya (*gatekeeping*), ditekan dengan teror/UU ITE, hingga **dibredel** (memicu *Streisand Effect* dan efek bumerang epistemik).
+- **Lima karakter platform medsos:** **X** (utas investigasi, *leaking wars*, *buzzer*), **TikTok** (video pendek viral, *tebar pesona* politisi, meme), **Instagram** (*carousel* infografis *Kabinet Bayangan*), **Threads** (keluhan biaya hidup kelas menengah), dan **YouTube** (dokumenter/podcast investigasi berumur panjang).
+- **Amplifikasi lintas-platform:** Isu kecil dapat merambat dari warga lokal/medsos ke pers independen, lalu memaksa media arus utama ikut memberitakan hingga memicu *Auto-Interrupt*.
 
 ### 5.6. Komunikasi
 
@@ -179,18 +184,20 @@ Koran, televisi, portal, media sosial, survei, pernyataan organisasi, editorial,
 
 | Artefak | Fungsi |
 | :--- | :--- |
-| Kliping koran | Peristiwa dan persepsi publik |
+| Kliping koran & portal berita | Peristiwa dan *framing* pers (terpengaruh kepemilikan & tekanan iklan) |
+| Kartu media sosial (X, TikTok, IG, Threads, YouTube) | Persepsi tersegmentasi, satire, bocoran, infografis, & dokumenter panjang |
 | Memo kementerian | Posisi dan laporan birokrasi |
+| Laporan ekonomi kuartalan (`Q1–Q4`) | Rilis berkala Menteri/BPS sesuai kalender riil (memiliki *reporting lag* & bias) |
 | Audit | Bukti administratif dan keuangan |
 | Laporan intelijen | Informasi lapangan dan analisis |
-| Notulensi rapat | Posisi, konflik, dan komitmen aktor |
-| Surat warga | Pengalaman masyarakat |
-| Hasil survei | Perkiraan opini publik |
-| Pidato | Komunikasi dan pembentukan persepsi |
-| Dokumen anggaran | Alokasi dan pelaksanaan sumber daya |
+| Notulensi rapat & agenda KTT/tamu negara | Posisi, konflik, MoU bilateral, dan komitmen aktor |
+| Surat warga | Pengalaman masyarakat & *Warga Tetap* (`U-9`) |
+| Hasil survei | Perkiraan opini publik (independen vs. pesanan) |
+| Pidato | Komunikasi domestik & internasional (G20, ASEAN, COP, PBB) |
+| Dokumen anggaran (APBN/RAPBN) | Alokasi dan pelaksanaan sumber daya |
 | Percakapan informal | Relasi dan informasi nonformal |
 | Arsip kebijakan | Jejak keputusan dan implementasi |
-| Laporan daerah | Kondisi lokal |
+| Laporan daerah | Kondisi lokal (*penguasa kecil*) |
 
 ### 6.1. Konteks
 
@@ -249,7 +256,7 @@ Laporan pelaksanaan mengikuti bias pelaksananya. Ketiadaan laporan harus dapat d
 
 ## 8. Pengalaman Waktu
 
-Angka waktu mengikuti `Design_System_Waktu.md`, kecuali yang diubah di bagian ini.
+Kalender permainan mengikuti **kalender Masehi riil mulai Pemilu 2024 (14 Februari 2024 – 20 Oktober 2034)** dengan laporan ekonomi kuartalan (**Q1–Q4** sesuai `ADR-008` dan `Design_System_Waktu.md`). Pemain dapat melihat hari, bulan, tahun, dan kuartal secara pasti—termasuk jadwal **KTT/forum internasional (G20, ASEAN, COP, PBB)** serta **kunjungan kenegaraan** yang menimbulkan kekosongan perhatian di dalam negeri (*away-from-desk vacuum*).
 
 ### 8.1. Arus Kalender
 
@@ -317,8 +324,13 @@ Institusional tetapi tidak kaku, realistis tanpa harus fotorealistis, informatif
 | :--- | :--- |
 | Memo Presiden | Formal, ringkas, administratif |
 | Dokumen rahasia | Berlapis, dengan penanda akses |
-| Koran | Editorial, hierarki berita, headline |
-| Media sosial | Fragmentaris, cepat, beragam suara |
+| Laporan kuartalan (`Q1–Q4`) & APBN | Resmi, tabel ringkas dengan tanggal rilis & catatan sumber |
+| Koran & portal berita | Editorial, hierarki berita, *headline*, nama penerbit jelas |
+| **X** *(Twitter)* | Utas pendek berantai, penanda tagar, tangkapan layar bocoran |
+| **TikTok** | Kartu klip video pendek vertikal dengan kutipan utama & nada populer |
+| **Instagram** | Kartu visual / *carousel* infografis ringkas |
+| **Threads** | Percakapan ringan-kritis berbentuk balasan pendek |
+| **YouTube** | Kartu dokumenter / *podcast* dengan durasi & ringkasan poin bahasan |
 | Audit | Tabel, bukti, catatan pemeriksaan |
 | Surat warga | Personal, tidak seragam |
 | Notulensi | Urutan pembahasan dan keputusan |

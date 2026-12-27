@@ -136,11 +136,11 @@ Masyarakat tidak bereaksi secara statis, melainkan **belajar dengan mengamati ko
 ## 8. Sistem Pidato Modular, Perang Narasi, & Kontrol Pers
 
 * **Pidato sebagai Instrumen Kekuasaan:** Pidato Presiden dirakit secara modular dari lima komponen: **Topik**, **Nada**, **Klaim Data**, **Janji Kebijakan**, dan **Sasaran Audiens**. Klaim yang bertentangan dengan fakta lapangan menggerus kredibilitas istana; setiap janji otomatis dicatat oleh Kabinet Bayangan dan ditagih realisasinya. Gelombang reaksi pidato merambat sekaligus ke segmen publik, ruang redaksi pers, jaringan *buzzer*, dan pasar keuangan.
-* **Pengendalian Pers & Ruang Informasi:** Menghadapi kritik tajam, pemain dapat memilih berbagai metode pengelolaan narasi dengan konsekuensi berantai:
-  * Menerbitkan narasi tandingan resmi istana.
-  * Mengerahkan jaringan *buzzer* untuk membanjiri media sosial dan mengalihkan isu.
-  * Melakukan *gatekeeping* akses liputan istana dan mengendalikan media lewat pencabutan belanja iklan negara.
-  * Melakukan intimidasi, teror terhadap jurnalis, hingga pembredelan pers.
+* **Pengendalian Pers & 5 Platform Media Sosial:** Menghadapi kritik tajam di **X, TikTok, Instagram, Threads, dan YouTube** (rincian di `Design_System_Media_Informasi.md`), pemain dapat memilih berbagai metode pengelolaan narasi dengan konsekuensi berantai:
+  * Menerbitkan narasi tandingan resmi istana dan mengarahkan *framing* lintas-platform.
+  * Mengerahkan jaringan *buzzer* untuk membanjiri linimasa (terutama X dan TikTok) serta mengalihkan isu.
+  * **"Membeli" pers** lewat belanja iklan negara, akuisisi konglomerat kroni, atau *gatekeeping* akses liputan istana.
+  * Melakukan intimidasi, tuntutan UU ITE, teror terhadap jurnalis, hingga pembredelan pers (berisiko *Streisand Effect* & efek bumerang epistemik).
 
 ---
 

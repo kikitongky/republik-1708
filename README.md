@@ -114,12 +114,12 @@ Masyarakat Republik 1708 tidak homogen, melainkan terbagi dalam lapisan kelas de
 
 ## 9. Peta Dokumentasi & Status Kematangan
 
-Proyek ini masih berada di tahap **pra-implementasi** (mematangkan rancangan konsep sebelum menentukan *tech stack* atau mulai *coding*). Target platform utama adalah **Android** dengan inti mesin simulasi lintas-platform.
+Proyek ini masih berada di tahap **pra-implementasi** (mematangkan rancangan konsep sebelum menentukan *tech stack* atau mulai *coding*). Target platform utama adalah **Android** dengan pasar **Indonesia**, menggunakan **kalender Masehi riil mulai Pemilu 2024 (14 Feb 2024 – 20 Okt 2034)** dan laporan ekonomi **Q1–Q4**.
 
-Untuk melacak dokumen mana yang sudah solid, konflik yang sudah disinkronkan, dan spesifikasi teknis yang masih kurang:
+Untuk melacak seluruh dokumen fondasi, 9 domain realitas Indonesia, ekosistem karakter lengkap, dinamika pers & 5 media sosial, serta spesifikasi yang masih kurang:
 
 * **[Doc/README.md](./Doc/README.md)** — Indeks utama, pohon dokumentasi, & status kematangan semua dokumen.
-* **[Doc/04_Arsitektur_Dan_Keputusan/Decision_Log.md](./Doc/04_Arsitektur_Dan_Keputusan/Decision_Log.md)** — Resolusi konflik (`C-1`–`C-7`), usulan desain (`U-1`–`U-11`), & `ADR-001`–`ADR-007`.
+* **[Doc/04_Arsitektur_Dan_Keputusan/Decision_Log.md](./Doc/04_Arsitektur_Dan_Keputusan/Decision_Log.md)** — Resolusi konflik (`C-1`–`C-7`), usulan desain (`U-1`–`U-11`), & `ADR-001`–`ADR-008`.
 * **[Doc/04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md](./Doc/04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md)** — Tinjauan arsitektur konsep (*stack-agnostic*).
 * **[Doc/05_Spesifikasi/README.md](./Doc/05_Spesifikasi/README.md)** — Daftar dokumen spesifikasi P0–P2 yang masih perlu dibuat.
 
