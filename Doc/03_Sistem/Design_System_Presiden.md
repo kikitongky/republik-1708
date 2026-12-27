@@ -29,7 +29,7 @@ Seluruh rancangan dalam dokumen ini tunduk pada **tiga hukum permanen**:
 
 ## 1. Posisi Pemain & Paradigma *Zero-HUD*
 
-Pemain langsung menduduki kursi Presiden terpilih di masa kini—mewarisi struktur pasca-kolonial (75 tahun merdeka), trauma otoritarianisme panjang, dan demokrasi transaksional yang dikuasai kartel politik. Permainan ini menolak pendekatan *god-view* yang menyederhanakan negara menjadi kumpulan angka yang bisa dioptimalkan.
+Pemain langsung menduduki kursi Presiden terpilih di masa kini—mewarisi struktur pasca-kolonial (79 tahun merdeka sejak 1945), trauma otoritarianisme panjang, dan demokrasi transaksional yang dikuasai kartel politik. Permainan ini menolak pendekatan *god-view* yang menyederhanakan negara menjadi kumpulan angka yang bisa dioptimalkan.
 
 ### 1.1. Pemisahan State Internal & Representasi Diegetik
 Prinsip *Zero-HUD* bukan berarti mesin simulasi tidak memiliki statistik. Mesin tetap menghitung variabel tersembunyi secara presisi, tetapi memisahkan secara mutlak dua lapisan berikut:

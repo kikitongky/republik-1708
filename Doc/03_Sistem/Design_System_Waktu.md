@@ -204,8 +204,8 @@ Untuk memudahkan implementasi pada kode mesin simulasi (netral *tech stack*), be
       interrupt_on_complete: true      # Apakah memicu Auto-Interrupt saat target_date tercapai
 
 ### Ringkasan Alur *Loop* Utama Mesin Waktu
-1. Jika `mode == "STRATEGIC_FLOW"` dan `flow_speed > 0`, mesin memajukan `total_days_elapsed += 1` setiap interval detik.
-2. Pada setiap `total_days_elapsed += 1`, mesin menjalankan:
+1. Jika `mode == "STRATEGIC_FLOW"` dan `flow_speed > 0`, mesin memajukan `days_since_start += 1` setiap interval detik (beserta pembaruan `calendar_date`, `quarter`, dan `days_in_office`).
+2. Pada setiap `days_since_start += 1`, mesin menjalankan:
    * Pembaruan variabel kausalitas harian (**Design System Kelindan**).
    * Pemrosesan progres antrean di `ScheduledPipelineItem` (**Design System Birokrasi & Epistemik**).
    * Pengecekan kondisi **Aturan Rem Otomatis (*Auto-Interrupt*)**.

@@ -24,8 +24,8 @@ Kabar baiknya: **tidak ada prinsip inti pengalaman yang tidak layak diimplementa
 | :--- | :--- | :--- | :--- |
 | **Epistemic Fog** (*Truth vs Testimony*) | Tinggi | Field tersembunyi (`accuracy`, `manipulation_intent`, `bias`) bocor ke UI | Pisahkan tipe data menjadi `ArtifactPublic` dan `ArtifactInternal` pada batas API mesin; UI secara fisik hanya menerima `ArtifactPublic`. |
 | **Zero-HUD & 2D Diegetic UI** | Tinggi | Teks padat di layar kecil membuat pemain lelah & bingung | Gunakan desain *mobile-first* dengan pola 3 lapis dokumen (`U-5`), mode teks polos, dan kontrol ukuran font. |
-| **Dual-Mode Time** (*Arus Kalender* ↔ *Hari Aktif*) | Tinggi | *Battery drain* / *race condition* jika *timer* jalan saat aplikasi di-*background* | Gunakan *discrete event simulation* berbasis detak integer `total_days_elapsed`; pause & autosave otomatis saat Android lifecycle `onPause`. |
-| **Jaringan Kausal *Kelindan*** | Sedang–Tinggi | Ledakan kompleksitas atau efek domino tak terkendali (`NaN`, *oscillation*) | Mulai dari graf *stock-and-flow* sederhana yang tervalidasi (clamp rentang nilai + uji *soak* 3.600 hari). |
+| **Dual-Mode Time** (*Arus Kalender* ↔ *Hari Aktif*) | Tinggi | *Battery drain* / *race condition* jika *timer* jalan saat aplikasi di-*background* | Gunakan *discrete event simulation* berbasis detak integer `days_since_start`; pause & autosave otomatis saat Android lifecycle `onPause`. |
+| **Jaringan Kausal *Kelindan*** | Sedang–Tinggi | Ledakan kompleksitas atau efek domino tak terkendali (`NaN`, *oscillation*) | Mulai dari graf *stock-and-flow* sederhana yang tervalidasi (clamp rentang nilai + uji *soak* ~3.900 hari). |
 | **Aktor & Organisasi Otonom** | Sedang | AI aktor terlalu rumit / mahal untuk dipelihara kontributor *open-source* | Gunakan *Utility Scoring* deterministik (bukan *Behavior Tree* raksasa atau LLM *runtime*). Mudah dibaca, dituning, dan didebug di data YAML/JSON. |
 | **Konten 10 Tahun Tanpa Repetisi** | **Risiko Tertinggi** | 100–140 Hari Aktif butuh ratusan varian dokumen & konsekuensi | Jangan mengandalkan *hand-written* murni atau LLM *runtime*. Gunakan **Templat Berbasis Slot** (*parameterized templates*) + *Event Director* dengan *cooldown* & *memory tags*. |
 | **Teks Artefak Bebas Halusinasi (`U-10`)** | Tinggi (jika templat) / Rendah (jika LLM *runtime*) | Jika memakai LLM *runtime* di ponsel: biaya API, butuh internet, lambat, rawan mengarang fakta | Gunakan **templat deterministik** untuk seluruh *runtime* game. LLM hanya dipakai *offline* oleh kontributor saat menulis draf templat di PR. |
@@ -70,7 +70,7 @@ republik-1708/
 │   │   ├── epistemic/      # Observer -> Filter -> Witness -> ArtifactPublic
 │   │   ├── director/       # Event Director budget & cooldown window
 │   │   └── save/           # Snapshot + Event Log serialization & migration
-│   └── cli-sim/            # Runner headless untuk soak test 90/360/3600 hari & inspector
+│   └── cli-sim/            # Runner headless untuk soak test 90/360/3900 hari & inspector
 └── apps/
     └── android-ui/         # Antarmuka Zero-HUD mobile-first (Capacitor + Web)
         ├── desk/           # Meja Kerja & Sekretariat
@@ -117,12 +117,12 @@ Sesuai `Experience_Design.md` §3.2 dan §11.11:
 - **Format:** `SaveGame = { schemaVersion, seed, initialSnapshot, commandLog[], latestStateSnapshot }`.
 - **Alasan:**
   1. Menyimpan `commandLog` membuat kita bisa **memutar ulang (*replay*) bug** yang dilaporkan pemain.
-  2. Menyimpan `latestStateSnapshot` membuat *load game* di ponsel instan (tanpa *replay* 3.600 hari dari nol).
+  2. Menyimpan `latestStateSnapshot` membuat *load game* di ponsel instan (tanpa *replay* ~3.900 hari dari nol).
   3. **Autosave** wajib dipicu setiap selesai tindakan di Hari Aktif, setiap 10 hari di Arus Kalender, dan saat Android `lifecycle: pause`.
 - **Penyimpanan lokal:** SQLite (lewat `@capacitor-community/sqlite`) atau IndexedDB/Filesystem terstruktur untuk menyimpan `Archive` yang tumbuh besar tanpa memuat semua teks panjang sekaligus ke RAM.
 
 ### 5.5. Risiko Performa & Skalabilitas 10 Tahun
-Selama 3.600 hari, proyeksi jumlah entitas agar tetap ringan di ponsel kelas menengah:
+Selama ~3.900 hari, proyeksi jumlah entitas agar tetap ringan di ponsel kelas menengah:
 - **Aktor penting (agen individu):** 25–45 aktor (bukan ratusan).
 - **Organisasi/Institusi:** 15–25 entitas.
 - **Warga Tetap (`U-9`):** 8–12 rumah tangga.

@@ -667,7 +667,7 @@ Minimal uji:
 
 - 90 hari.
 - 360 hari.
-- 3.600 hari.
+- ~3.900 hari (3.901 hari pada kalender riil 2024–2034).
 
 Periksa:
 

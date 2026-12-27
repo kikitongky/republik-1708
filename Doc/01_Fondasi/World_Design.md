@@ -20,10 +20,12 @@ Kondisi Republik 1708 saat pemain dilantik sebagai Presiden merupakan akumulasi 
 
 | Era Sejarah | Peristiwa & Karakteristik Utama | Warisan Struktural di Masa Kini |
 | :--- | :--- | :--- |
-| **I. Kolonialisme & Kemerdekaan (75 Tahun Lalu)** | Ratusan tahun penjajahan Belanda menjadikan kepulauan ini mesin ekstraksi perkebunan dan mineral. Kemerdekaan direbut 75 tahun silam melalui revolusi fisik dan diplomasi. | Hukum agraria dan pertambangan masih mewarisi watak kolonial (*domein verklaring* terselubung): negara dengan mudah mengklaim tanah adat demi konsesi modal. Pembangunan terpusat di pulau utama, meninggalkan wilayah luar dalam ketertinggalan. |
+| **I. Kolonialisme & Kemerdekaan (79 Tahun Lalu, 1945–2024)** | Ratusan tahun penjajahan Belanda menjadikan kepulauan ini mesin ekstraksi perkebunan dan mineral. Kemerdekaan direbut pada **1945** (79 tahun sebelum awal permainan 2024) melalui revolusi fisik dan diplomasi. | Hukum agraria dan pertambangan masih mewarisi watak kolonial (*domein verklaring* terselubung): negara dengan mudah mengklaim tanah adat demi konsesi modal. Pembangunan terpusat di pulau utama, meninggalkan wilayah luar dalam ketertinggalan. |
 | **II. Tiga Dekade Otoritarianisme** | Rezim militeristik berkuasa selama lebih dari 30 tahun. Diawali dengan penumpasan dan pembantaian massal kelompok kiri/komunis, diikuti pembungkaman oposisi, kontrol pers total, dan penciptaan konglomerasi kroni. | **Intelijen dan Militer** memiliki doktrin operasi senyap dan budaya impunitas yang mengakar. Kasus-kasus pelanggaran HAM berat masa lalu (pembantaian massal, penghilangan paksa) tetap menggantung tanpa pengadilan, menjadi utang sejarah yang terus ditagih aktivis dan dunia internasional. |
 | **III. Reformasi & Pembajakan Kartel** | Krisis ekonomi dan gerakan mahasiswa menumbangkan rezim otoriter. Lahir kebebasan pers, pemilu langsung, lembaga antikorupsi (**KPK**), **Komnas HAM**, serta penguatan masyarakat sipil (**ICW**, **LBH**). | Demokrasi prosedural berjalan, tetapi mahalnya ongkos pemilu melahirkan **kartel politik**. Partai-partai koalisi dan oligarki pemodal membajak institusi demokrasi melalui transaksi kursi, proyek kementerian, dan revisi undang-undang yang melemahkan pengawasan. |
-| **IV. Era Kontemporer (Masa Pemerintahan Pemain)** | Republik 1708 memasuki era digital dengan populasi muda yang terhubung media sosial, krisis iklim akibat ekstraksi masif, serta himpitan geopolitik global. | Polarisasi informasi tajam antara ekosistem *buzzer* bayaran dengan gerakan warga kritis berbasis data (**Kabinet Bayangan**). Ekonomi terjebak dalam ketergantungan ekspor bahan mentah dan rente impor energi. |
+| **IV. Era Kontemporer (Kalender Riil 2024–2034)** | Mengikuti **kalender Gregorian riil** mulai **Pemilu 14 Feb 2024** → transisi menuju **Pelantikan 20 Okt 2024** → **Pemilu Feb 2029** → **Akhir Periode 2 pada 20 Okt 2034** (**~3.900 hari / tepatnya 3.901 hari**), dengan siklus laporan ekonomi/menteri **Q1–Q4**. | Polarisasi informasi tajam antara ekosistem *buzzer* bayaran dengan gerakan warga kritis berbasis data (**Kabinet Bayangan**). Ekonomi terjebak dalam ketergantungan ekspor bahan mentah dan rente impor energi. |
+
+> **Konvensi Penamaan:** Lembaga negara, kementerian, dan institusi resmi memakai **nama asli** (mis. KPK, Komnas HAM, BPS, BI, DPR, TNI, Polri, BIN), sedangkan **tokoh/orang hidup memakai nama fiktif**—sejalan dengan catatan etis di [Design_System_Karakter.md](../03_Sistem/Design_System_Karakter.md).
 
 ---
 
@@ -56,6 +58,7 @@ Ekonomi Republik 1708 bekerja sebagai satu ekosistem tertutup di mana kebijakan 
 ```text
 [TEKANAN GLOBAL & GEOPOLITIK]
   Konflik Selat Hormuz (Minyak) | Perang Rusia-Ukraina (Pupuk & Gandum) | Perang Dagang AI
+  *(mengikuti kecenderungan nyata, namun waktu, intensitas, & durasinya bervariasi menurut seed)*
                                         │
                                         ▼
 [STRUKTUR MONOPOLI & KEBIJAKAN ELIT]

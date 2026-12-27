@@ -14,8 +14,10 @@
 Doc/
 ├── README.md                                  # Indeks & pelacak kematangan (file ini)
 ├── 01_Fondasi/
+│   ├── Data_Awal_2024.md                      # Angka awal bersumber (beras, kurs, APBN, kursi DPR 2024)
 │   ├── Filosofi_Design.md                     # Kompas etis, epistemologis, & sosiologis
-│   └── World_Design.md                        # Lore bible, 4 era sejarah, & zona konflik
+│   ├── ResearchFoundation:SocialSimulation&AutonomousAgents.md  # Pondasi riset simulasi sosial & agen otonom
+│   └── World_Design.md                        # Lore bible, 4 era sejarah (79 th merdeka), & zona konflik
 ├── 02_Pengalaman/
 │   └── Experience_Design.md                   # Pengalaman pemain, Zero-HUD, & kontrak UI-Mesin
 ├── 03_Sistem/
@@ -23,14 +25,17 @@ Doc/
 │   ├── Design_System_Presiden.md              # Mekanika kepresidenan, pidato, Credibility Debt
 │   ├── Design_System_Waktu.md                 # Kalender riil 2024–2034, Q1–Q4, slot agenda, lag
 │   ├── Design_System_Birokrasi.md             # Aktor, organisasi, pipa kebijakan, & epistemik
-│   ├── Design_System_Karakter.md              # Daftar lengkap menteri, DPR, MA/MK, independen, sipil
+│   ├── Design_System_Daerah.md                # Dinamika daerah, pemda, otonomi, & penguasa kecil
+│   ├── Design_System_Imigrasi.md              # Brain drain, PMI, remitansi, WNA bekerja/usaha ilegal (Bali)
+│   ├── Design_System_Karakter.md              # Hub & indeks desain karakter
+│   ├── Karakter/                              # Profil spesifik karakter per bidang (01–07)
 │   ├── Design_System_Kelindan.md              # Jaringan kausalitas, 5 rantai domino, feedback loops
 │   ├── Design_System_Sosial.md                # Stratifikasi kelas RI, bansos, BPJS, Warga Tetap
 │   ├── Design_System_Ekonomi.md               # APBN, Q1–Q4, migas, pangan, cukai, tambang
 │   ├── Design_System_Politik.md               # Multipartai, DPR, Pilkada, Pemilu 2024/2029
 │   ├── Design_System_Kebudayaan.md            # ABS, patronase, adat, agama, seni, satire
 │   ├── Design_System_Ekologi_Agraria.md       # Tambang, sawit, AMDAL, karhutla, banjir, tanah ulayat
-│   ├── Design_System_Hukum_Keamanan.md        # Polri, TNI, BIN, UU ITE, lawfare, HAM, separatisme
+│   ├── Design_System_Hukum_Keamanan.md        # Polri, TNI, BIN, BSSN, Bakamla, PPATK, lawfare, Kelindan
 │   ├── Design_System_Media_Informasi.md       # Pers, konglomerasi media, buzzer, survei, bocoran
 │   ├── Design_System_Geopolitik_Diplomasi.md  # G20, ASEAN, COP, PBB, kunjungan & tamu negara
 │   └── Design_System_Pendidikan_Kesehatan.md  # UKT/SPP, guru honorer, 3T, BPJS, stunting, obat
@@ -48,26 +53,30 @@ Doc/
 | Dokumen | Status | Catatan Terkini |
 | :--- | :--- | :--- |
 | [README.md](../README.md) | `PARTIAL` | Tersinkron (`U-8`, Android, peta dokumentasi). |
+| [01_Fondasi/Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md) | `DRAFT` | Draft 0.1 — angka awal bersumber & bertanggal (beras, kurs/APBN 2024, kursi DPR 2024–2029 & pembanding 2019–2024). |
 | [01_Fondasi/Filosofi_Design.md](./01_Fondasi/Filosofi_Design.md) | `SOLID` | Jangkar etis & filosofis utama. |
-| [01_Fondasi/World_Design.md](./01_Fondasi/World_Design.md) | `PARTIAL` | Perlu rincian daftar wilayah konkret, partai/kursi DPR awal 2024, dan kondisi awal riil. |
+| [01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md](./01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md) | `REFERENCE` | Pondasi riset simulasi sosial & agen otonom (`ADR-011`) — acuan wajib pengembangan `03_Sistem/`. |
+| [01_Fondasi/World_Design.md](./01_Fondasi/World_Design.md) | `PARTIAL` | Tersinkron (79 th merdeka, kalender 2024–2034, `ADR-009`/`ADR-010`). Rujukan data awal di [Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md). |
 | [02_Pengalaman/Experience_Design.md](./02_Pengalaman/Experience_Design.md) | `SOLID` | Draft 0.4 tersinkron penuh (kalender 2024–2034, Q1–Q4, pers & 5 medsos, karakter, KTT/tamu negara). |
-| [03_Sistem/Design_System.md](./03_Sistem/Design_System.md) | `SUMMARY` | Ringkasan eksekutif untuk pembaca baru (`C-7`). |
-| [03_Sistem/Design_System_Presiden.md](./03_Sistem/Design_System_Presiden.md) | `SOLID` | Kalender riil **2024–2034**, `U-8`, pers & 5 medsos, dan *seeded determinism* (`C-5`). |
-| [03_Sistem/Design_System_Waktu.md](./03_Sistem/Design_System_Waktu.md) | `SOLID` | Kalender Masehi riil mulai **14 Feb 2024**, siklus **Q1–Q4**, 4 slot agenda (`U-2`), `U-6`/`U-7`/`U-8`. |
+| [03_Sistem/Design_System.md](./03_Sistem/Design_System.md) | `SUMMARY` | Ringkasan eksekutif ringkas & hub navigasi (`C-7`). |
+| [03_Sistem/Design_System_Presiden.md](./03_Sistem/Design_System_Presiden.md) | `SOLID` | Kalender riil **2024–2034**, 79 th merdeka, `U-8`, pers & 5 medsos, dan *seeded determinism* (`C-5`). |
+| [03_Sistem/Design_System_Waktu.md](./03_Sistem/Design_System_Waktu.md) | `SOLID` | Kalender Masehi riil **14 Feb 2024 – 20 Okt 2034** (**~3.900 / 3.901 hari**), `days_since_start`, `Q1–Q4`, `U-2`/`U-6`/`U-7`/`U-8`. |
 | [03_Sistem/Design_System_Birokrasi.md](./03_Sistem/Design_System_Birokrasi.md) | `PARTIAL` | Atribut laporan dipisah `public` vs `hidden` (`U-10`); butuh skema numerik di `05_Spesifikasi/`. |
-| [03_Sistem/Design_System_Karakter.md](./03_Sistem/Design_System_Karakter.md) | `DRAFT` | Draft 0.1 peta lengkap karakter (Ring 1, 17 kementerian, DPR, MK/MA, 11 lembaga independen, TNI/Polri/BIN, oligarki, pemda, sipil, *Warga Tetap*). |
+| [03_Sistem/Design_System_Daerah.md](./03_Sistem/Design_System_Daerah.md) | `DRAFT` | Dinamika daerah, pemda, otonomi daerah, & *penguasa kecil*. |
+| [03_Sistem/Design_System_Imigrasi.md](./03_Sistem/Design_System_Imigrasi.md) | `DRAFT` | Draft 0.1 — *brain drain*/PMI saat negara kalut, WNA bekerja/usaha ilegal (Bali), Ditjen Imigrasi/BP2MI, & integrasi *Kelindan*. |
+| [03_Sistem/Design_System_Karakter.md](./03_Sistem/Design_System_Karakter.md) | `SOLID` | Draft 0.2 — hub & indeks yang dipecah ke 7 folder bidang di `03_Sistem/Karakter/`. |
 | [03_Sistem/Design_System_Kelindan.md](./03_Sistem/Design_System_Kelindan.md) | `PARTIAL` | Tersinkron `C-5` & pipa kanonik `C-6`; butuh kamus variabel numerik & ambang di `05_Spesifikasi/`. |
 | [03_Sistem/Design_System_Sosial.md](./03_Sistem/Design_System_Sosial.md) | `DRAFT` | Draft 0.1 berbasis realitas RI (kelas, bansos, *social learning*, *Warga Tetap*). |
 | [03_Sistem/Design_System_Ekonomi.md](./03_Sistem/Design_System_Ekonomi.md) | `DRAFT` | Draft 0.1 berbasis APBN RI & **Q1–Q4** (migas, pangan, cukai, tambang). |
 | [03_Sistem/Design_System_Politik.md](./03_Sistem/Design_System_Politik.md) | `DRAFT` | Draft 0.1 berbasis multipartai RI & siklus 2024/2029/2034. |
 | [03_Sistem/Design_System_Kebudayaan.md](./03_Sistem/Design_System_Kebudayaan.md) | `DRAFT` | Draft 0.1 (ABS, patronase, adat, agama, seni, satire). |
 | [03_Sistem/Design_System_Ekologi_Agraria.md](./03_Sistem/Design_System_Ekologi_Agraria.md) | `DRAFT` | Draft 0.1 (tambang, sawit, AMDAL, karhutla/banjir musiman, konflik agraria). |
-| [03_Sistem/Design_System_Hukum_Keamanan.md](./03_Sistem/Design_System_Hukum_Keamanan.md) | `DRAFT` | Draft 0.1 (Polri, TNI, BIN, UU ITE/*lawfare*, HAM masa lalu, separatisme). |
+| [03_Sistem/Design_System_Hukum_Keamanan.md](./03_Sistem/Design_System_Hukum_Keamanan.md) | `SOLID` | Draft 0.2 — arsitektur Polri/TNI/BIN/BSSN/Bakamla/PPATK/KPK/Komnas HAM, mekanik alat negara Presiden, & integrasi penuh *Kelindan*. |
 | [03_Sistem/Design_System_Media_Informasi.md](./03_Sistem/Design_System_Media_Informasi.md) | `SOLID` | Draft 0.2 — dinamika pers (dibeli/iklan/ditekan/dibredel), **5 medsos (Instagram, YouTube, X, Threads, TikTok)**, & amplifikasi lintas-platform. |
-| [03_Sistem/Design_System_Geopolitik_Diplomasi.md](./03_Sistem/Design_System_Geopolitik_Diplomasi.md) | `DRAFT` | Draft 0.1 (G20, ASEAN, COP, PBB, kunjungan luar negeri & tamu negara, *away-from-desk vacuum*). |
+| [03_Sistem/Design_System_Geopolitik_Diplomasi.md](./03_Sistem/Design_System_Geopolitik_Diplomasi.md) | `DRAFT` | Draft 0.1 (G20, ASEAN, COP, PBB, kunjungan & tamu negara, *away-from-desk vacuum*). |
 | [03_Sistem/Design_System_Pendidikan_Kesehatan.md](./03_Sistem/Design_System_Pendidikan_Kesehatan.md) | `DRAFT` | Draft 0.1 (UKT/SPP, guru honorer, 3T, BPJS, stunting, harga obat/pembalut). |
-| [04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md) | `ACTIVE` | Semua konflik `C-1`–`C-7` `RESOLVED`; kalender riil 2024 & `Q1–Q4` (`ADR-008`); `ADR-001` `DEFERRED`. |
-| [04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md](./04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md) | `SOLID` | *Stack-agnostic* — pegangan konsep arsitektur. |
+| [04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md) | `ACTIVE` | Semua konflik `C-1`–`C-7` `RESOLVED`; `ADR-008`–`ADR-011` aktif; `ADR-001` `DEFERRED`. |
+| [04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md](./04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md) | `SOLID` | *Stack-agnostic* — tersinkron `days_since_start` & ~3.900 hari. |
 | [05_Spesifikasi/README.md](./05_Spesifikasi/README.md) | `MISSING` | **Langkah besar berikutnya:** 8 spesifikasi kanonik P0–P2 sebelum *coding*. |
 
 ---

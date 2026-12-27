@@ -76,7 +76,7 @@ Kelindan tidak dibangun sebagai lima sistem yang berdiri sendiri. Lima rantai do
 | **1. Kekuasaan, Waktu, & Epistemik** | Keputusan Presiden, kapasitas perhatian, bias informasi, delegasi, dan pengabaian |
 | **2. Geopolitik & Ekonomi Politik** | Perdagangan internasional, energi, investasi, tambang, rente, APBN, dan utang |
 | **3. Kehidupan Masyarakat** | Harga kebutuhan pokok, pekerjaan, pendidikan, kesehatan, daya beli, dan lingkungan |
-| **4. Hukum, Aparat, & Institusi** | Legislatif, yudikatif, penegakan hukum, intelijen, kepolisian, dan militer |
+| **4. Hukum, Aparat, & Institusi** | Legislatif, yudikatif, penegakan hukum, intelijen, kepolisian, dan militer (rincian mekanik & umpan balik di [Design_System_Hukum_Keamanan.md](./Design_System_Hukum_Keamanan.md)) |
 | **5. Sosiologi & Respons Publik** | Kelas sosial, opini publik, gerakan warga, media, organisasi masyarakat, dan *social learning* |
 | **6. Ekologi & Sumber Daya** | Hutan, air, tanah, pesisir, iklim, keanekaragaman hayati, dan daya dukung lingkungan |
 | **7. Budaya & Informasi** | Pendidikan, seni, bahasa, media, budaya populer, propaganda, dan produksi pengetahuan |

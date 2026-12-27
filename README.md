@@ -12,7 +12,7 @@ Pemain langsung duduk di kursi Presiden terpilih di masa kini. Tidak ada tutoria
 
 Permainan berlatar di sebuah negara kepulauan modern bernama **Republik 1708**. Pemain tidak memulai pemerintahan dari ruang hampa, melainkan mewarisi struktur kekuasaan yang dibentuk oleh sejarah panjang yang dekat dengan realitas empiris Indonesia:
 
-* **Warisan Kolonial (75 Tahun Merdeka):** Bekas jajahan Belanda yang struktur hukum agraria dan ekstraksi sumber daya alamnya masih menyisakan watak kolonial, menciptakan ketimpangan tajam antara pusat kekuasaan dan wilayah pinggiran.
+* **Warisan Kolonial (79 Tahun Merdeka, 1945–2024):** Bekas jajahan Belanda yang struktur hukum agraria dan ekstraksi sumber daya alamnya masih menyisakan watak kolonial, menciptakan ketimpangan tajam antara pusat kekuasaan dan wilayah pinggiran.
 * **Trauma Otoritarianisme:** Tiga dekade cengkeraman rezim militeristik di masa lalu (pembantaian kelompok komunis, kooptasi birokrasi, lahirnya konglomerasi kroni, dan kasus pelanggaran HAM berat yang tidak pernah tuntas).
 * **Reformasi yang Dibajak:** Gelombang demokratisasi melahirkan kebebasan pers, lembaga antikorupsi (**KPK**), **Komnas HAM**, dan masyarakat sipil kritis (**ICW**, **LBH**), namun biaya politik yang mahal membuat demokrasi dikendalikan oleh kartel partai dan oligarki.
 * **Hari Pertama Menjabat:** Pemain naik ke kursi Presiden bukan sebagai pahlawan tunggal yang steril, melainkan hasil kompromi dari **oligarki pemodal**, **partai koalisi**, dan **harapan masyarakat** yang menuntut perubahan. Di awal permainan, pemain memberi nama kabinetnya sendiri, memilih **janji kampanye utama**, dan menetapkan **program prioritas awal**—yang sejak detik pertama langsung ditagih oleh para penyokong maupun pengkritiknya.

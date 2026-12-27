@@ -11,4 +11,4 @@ Folder ini menampung dokumen spesifikasi formal (*stack-agnostic*) yang menjemba
 | **P1** | `Spec_Epistemic_Template.md` | Spesifikasi templat artefak berbasis *slot* (`U-10`), aturan suara sumber (*source voice*), dan mekanisme anti-repetisi 10 tahun (`Q-4`). |
 | **P1** | `Spec_Simulation_Loop.md` | Urutan pasti fase *tick* harian agar deterministik & bebas *order-dependent bug*, termasuk *Event Director* dan *cooldown window*. |
 | **P2** | `Spec_Content_Catalog_Y1.md` | Katalog konten konkret Tahun 1 (profil wilayah, partai/kursi DPR awal, *Warga Tetap*, lembaga survei beserta biasnya, opsi pidato modular, aktivitas privat satir). |
-| **P2** | `Spec_Test_Invariants.md` | Kontrak uji otomatis *headless*: determinisme *seed*, *soak test* 90/360/3600 hari tanpa input, uji anti-bocor field `hidden`, dan verifikasi `U-1` (≥2 sinyal sebelum krisis). |
+| **P2** | `Spec_Test_Invariants.md` | Kontrak uji otomatis *headless*: determinisme *seed*, *soak test* 90/360/3900 hari tanpa input, uji anti-bocor field `hidden`, dan verifikasi `U-1` (≥2 sinyal sebelum krisis). |

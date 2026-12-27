@@ -433,7 +433,7 @@ Hari pertama permainan berfungsi sebagai pengenalan di dalam dunia: serah terima
 | Dokumen | Status Sinkronisasi |
 | :--- | :--- |
 | `03_Sistem/Design_System_Waktu.md` | **Selesai** — `U-2`, `U-6`, `U-7`, `U-8`, `C-2`, `C-4`; "indikator suhu sosial" dihapus. |
-| `README.md`, `03_Sistem/Design_System.md`, `03_Sistem/Design_System_Presiden.md` | **Selesai** — `U-8` pada aturan lembur; `C-1` (3.600 hari); `C-5` (*seeded deterministic*); rename `.md`. |
+| `README.md`, `03_Sistem/Design_System.md`, `03_Sistem/Design_System_Presiden.md` | **Selesai** — `U-8` pada aturan lembur; `C-1` (kalender riil 2024–2034, ~3.900 hari / tepatnya 3.901 hari); `C-5` (*seeded deterministic*); rename `.md`. |
 | `03_Sistem/Design_System_Birokrasi.md` | **Selesai** — `U-10`; pemisahan atribut laporan `public` vs `hidden`; `C-6` pipa kanonik. |
 | `03_Sistem/Design_System_Kelindan.md` | **Selesai** — `C-5` (*seeded deterministic*); `C-6` pemetaan pipa kanonik. |
 
