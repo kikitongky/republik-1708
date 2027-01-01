@@ -33,7 +33,7 @@
 
 | Aspek | Dokumen Utama | Cakupan Singkat |
 | :--- | :--- | :--- |
-| **Fondasi & Dunia** | [Filosofi_Design.md](../01_Fondasi/Filosofi_Design.md), [World_Design.md](../01_Fondasi/World_Design.md), [Data_Awal_2024.md](../01_Fondasi/Data_Awal_2024.md) | Etika desain, 4 era sejarah, zona konflik, angka awal bersumber 2024. |
+| **Fondasi & Dunia** | [Filosofi_Design.md](../01_Fondasi/Filosofi_Design.md), [Identitas_Konstitusi_Bangsa.md](../01_Fondasi/Identitas_Konstitusi_Bangsa.md), [World_Design.md](../01_Fondasi/World_Design.md), [Data_Awal_2024.md](../01_Fondasi/Data_Awal_2024.md) | Etika desain, Pancasila/UUD 1945/karakter bangsa, 4 era sejarah, zona konflik, angka awal 2024. |
 | **Pondasi Riset** | [ResearchFoundation](../01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md) | Rujukan metodologi simulasi sosial & agen otonom bagi kontributor/agent. |
 | **Pengalaman Pemain** | [Experience_Design.md](../02_Pengalaman/Experience_Design.md) | *Zero-HUD*, 3 lapis dokumen (`U-5`), *Warga Tetap* (`U-9`), kriteria uji A–K. |
 | **Kepresidenan** | [Design_System_Presiden.md](./Design_System_Presiden.md) | Aksi Presiden, pidato modular, *Credibility Debt*, kejatuhan prematur, *ending*. |

@@ -16,6 +16,7 @@ Doc/
 ├── 01_Fondasi/
 │   ├── Data_Awal_2024.md                      # Angka awal bersumber (beras, kurs, APBN, kursi DPR 2024)
 │   ├── Filosofi_Design.md                     # Kompas etis, epistemologis, & sosiologis
+│   ├── Identitas_Konstitusi_Bangsa.md         # Pancasila, UUD 1945, hierarki hukum, karakter bangsa, manuver
 │   ├── ResearchFoundation:SocialSimulation&AutonomousAgents.md  # Pondasi riset simulasi sosial & agen otonom
 │   └── World_Design.md                        # Lore bible, 4 era sejarah (79 th merdeka), & zona konflik
 ├── 02_Pengalaman/
@@ -56,6 +57,7 @@ Doc/
 | [README.md](../README.md) | `PARTIAL` | Tersinkron (`U-8`, Android, peta dokumentasi). |
 | [01_Fondasi/Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md) | `DRAFT` | Draft 0.1 — angka awal bersumber & bertanggal (beras, kurs/APBN 2024, kursi DPR 2024–2029 & pembanding 2019–2024). |
 | [01_Fondasi/Filosofi_Design.md](./01_Fondasi/Filosofi_Design.md) | `SOLID` | Jangkar etis & filosofis utama. |
+| [01_Fondasi/Identitas_Konstitusi_Bangsa.md](./01_Fondasi/Identitas_Konstitusi_Bangsa.md) | `DRAFT` | Draft 0.1 — Pancasila, UUD 1945, hierarki hukum, Bhinneka Tunggal Ika, norma hidup, & matriks manuver Presiden. |
 | [01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md](./01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md) | `REFERENCE` | Pondasi riset simulasi sosial & agen otonom (`ADR-011`) — acuan wajib pengembangan `03_Sistem/`. |
 | [01_Fondasi/World_Design.md](./01_Fondasi/World_Design.md) | `PARTIAL` | Tersinkron (79 th merdeka, kalender 2024–2034, `ADR-009`/`ADR-010`). Rujukan data awal di [Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md). |
 | [02_Pengalaman/Experience_Design.md](./02_Pengalaman/Experience_Design.md) | `SOLID` | Draft 0.4 tersinkron penuh (kalender 2024–2034, Q1–Q4, pers & 5 medsos, karakter, KTT/tamu negara). |
