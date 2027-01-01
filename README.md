@@ -6,6 +6,10 @@
 
 Pemain langsung duduk di kursi Presiden terpilih di masa kini. Tidak ada tutorial panjang yang menggurui, tidak ada indikator moralitas hitam-putih, dan tidak ada angka statistik negara yang selalu terpampang di layar. Pemain hanya dihadapkan pada tumpukan laporan, keterbatasan waktu, intrik lingkaran dalam istana, dan efek domino dari setiap keputusan maupun pembiaran.
 
+Bukan simulasi negara berdasarkan banyaknya entitas, melainkan simulasi negara berdasarkan karakter, kepentingan, hubungan, dan perilaku para aktornya—serta konsekuensi sosial yang muncul dari interaksi mereka.
+
+Game Simulasi ini lebih berfokus pada gejala-gejala sosial dan kausalitasnya. 
+
 ---
 
 ## 1. Konteks Dunia: Republik 1708
