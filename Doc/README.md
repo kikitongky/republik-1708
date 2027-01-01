@@ -14,11 +14,12 @@
 Doc/
 ├── README.md                                  # Indeks & pelacak kematangan (file ini)
 ├── 01_Fondasi/
-│   ├── Data_Awal_2024.md                      # Angka awal bersumber (beras, kurs, APBN, kursi DPR 2024)
+│   ├── Premis_Utama.md                        # Premis cerita, profil protagonis, & taruhan politik 2024–2034
 │   ├── Filosofi_Design.md                     # Kompas etis, epistemologis, & sosiologis
 │   ├── Identitas_Konstitusi_Bangsa.md         # Pancasila, UUD 1945, hierarki hukum, karakter bangsa, manuver
-│   ├── ResearchFoundation:SocialSimulation&AutonomousAgents.md  # Pondasi riset simulasi sosial & agen otonom
-│   └── World_Design.md                        # Lore bible, 4 era sejarah (79 th merdeka), & zona konflik
+│   ├── World_Design.md                        # Lore bible, 4 era sejarah (79 th merdeka), & zona konflik
+│   ├── Data_Awal_2024.md                      # Angka awal bersumber (beras, kurs, APBN, kursi DPR 2024)
+│   └── ResearchFoundation:SocialSimulation&AutonomousAgents.md  # Pondasi riset simulasi sosial & agen otonom
 ├── 02_Pengalaman/
 │   └── Experience_Design.md                   # Pengalaman pemain, Zero-HUD, & kontrak UI-Mesin
 ├── 03_Sistem/
@@ -56,7 +57,8 @@ Doc/
 
 | Dokumen | Status | Catatan Terkini |
 | :--- | :--- | :--- |
-| [README.md](../README.md) | `PARTIAL` | Tersinkron (`U-8`, Android, peta dokumentasi). |
+| [README.md](../README.md) | `PARTIAL` | Tersinkron (`U-8`, Android, premis utama, peta dokumentasi). |
+| [01_Fondasi/Premis_Utama.md](./01_Fondasi/Premis_Utama.md) | `SOLID` | **Kanonik** — profil protagonis (fiktif, `ADR-009`), bayangan 1998, & taruhan politik 2024–2034. |
 | [01_Fondasi/Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md) | `DRAFT` | Draft 0.1 — angka awal bersumber & bertanggal (beras, kurs/APBN 2024, kursi DPR 2024–2029 & pembanding 2019–2024). |
 | [01_Fondasi/Filosofi_Design.md](./01_Fondasi/Filosofi_Design.md) | `SOLID` | Jangkar etis & filosofis utama. |
 | [01_Fondasi/Identitas_Konstitusi_Bangsa.md](./01_Fondasi/Identitas_Konstitusi_Bangsa.md) | `DRAFT` | Draft 0.1 — Pancasila, UUD 1945, hierarki hukum, Bhinneka Tunggal Ika, norma hidup, & matriks manuver Presiden. |
@@ -89,11 +91,18 @@ Doc/
 
 ---
 
-## 3. Hierarki Sumber Kebenaran (*Source of Truth*)
+## 3. Hierarki Sumber Kebenaran & Alur Baca Wajib (*Untuk Kontributor & AI Agent*)
 
-1. **[04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md)** (keputusan `ACCEPTED` / `RESOLVED`)
-2. **`05_Spesifikasi/Spec_*.md`** (spesifikasi kanonik, setelah ditulis)
-3. **[02_Pengalaman/Experience_Design.md](./02_Pengalaman/Experience_Design.md)** (kontrak pengalaman pemain & Zero-HUD)
-4. **Dokumen di `03_Sistem/`** (mekanika subsistem & 9 domain RI)
-5. **Dokumen di `01_Fondasi/`** (jangkar filosofis & dunia)
-6. **[03_Sistem/Design_System.md](./03_Sistem/Design_System.md)** & **[README.md](../README.md)** (ringkasan konseptual)
+Jika terjadi perbedaan antar dokumen, gunakan **urutan otoritas berikut** (nomor lebih kecil **mengalahkan** nomor lebih besar):
+
+1. **[04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md)** — Keputusan baku (`ACCEPTED` / `RESOLVED`), termasuk `ADR-009` (nama lembaga asli, **orang hidup fiktif**) & `ADR-011` (`ResearchFoundation`).
+2. **`05_Spesifikasi/Spec_*.md`** — Spesifikasi formal & skema data kanonik *(jika sudah ditulis)*.
+3. **Fondasi Utama (`01_Fondasi/`):**
+   - **[Premis_Utama.md](./01_Fondasi/Premis_Utama.md)** — Siapa Presiden yang dimainkan & taruhan perpolitikan 2024–2034.
+   - **[Filosofi_Design.md](./01_Fondasi/Filosofi_Design.md)** & **[Identitas_Konstitusi_Bangsa.md](./01_Fondasi/Identitas_Konstitusi_Bangsa.md)** — Etika desain, Pancasila, UUD 1945, & norma bangsa.
+   - **[World_Design.md](./01_Fondasi/World_Design.md)**, **[Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md)**, & **[ResearchFoundation](./01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md)** — Dunia, angka awal bersumber, & metodologi riset.
+4. **[02_Pengalaman/Experience_Design.md](./02_Pengalaman/Experience_Design.md)** — Kontrak pengalaman pemain, *Zero-HUD*, & kriteria uji A–K.
+5. **Dokumen di `03_Sistem/` & `03_Sistem/Karakter/`** — Mekanika subsistem, jaringan kausal *Kelindan*, & profil karakter per bidang.
+6. **[03_Sistem/Design_System.md](./03_Sistem/Design_System.md)** & **[README.md](../README.md)** — Ringkasan eksekutif (bukan sumber rinci).
+
+> **Urutan Baca Cepat untuk AI Agent Baru:** `Decision_Log.md` → `Premis_Utama.md` → `Experience_Design.md` → dokumen `03_Sistem/` yang relevan dengan tugas → `ResearchFoundation` (untuk perancangan mekanik/agen).

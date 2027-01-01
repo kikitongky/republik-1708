@@ -190,6 +190,9 @@ Pemerintahan dapat runtuh sebelum masa jabatan usai apabila interaksi variabel s
 * **Pemakzulan Konstitusional (*Impeachment*):** Pecahnya koalisi parlemen yang bersatu dengan lembaga yudikatif akibat pelanggaran konstitusi atau skandal operasi gelap yang terbukti.
 * **Kudeta:** Hilangnya loyalitas faksi bersenjata dan pemodal secara bersamaan di tengah krisis legitimasi nasional.
 * **Kolaps Fiskal & Ekonomi:** Gagal bayar utang negara akibat defisit kronis, kebocoran rente, dan terhentinya pasokan impor energi maupun pangan.
+* **Percobaan / Ancaman Pembunuhan (*Asasinasi*):** Puncak risiko keamanan fisik (`physical_threat_risk`, [Design_System_Lingkar_Istana.md](./Design_System_Lingkar_Istana.md)) ketika Presiden membuat terlalu banyak musuh mematikan sementara pengamanan **Paspampres** melemah atau disusupi.
+
+> Lihat gambaran lengkap taruhan hidup perpolitikan & spektrum relasi (*dipatuhi, ditakuti, dihormati, dijauhi, dimusuhi, hingga kombinasinya*) di [Premis_Utama.md](../01_Fondasi/Premis_Utama.md).
 
 ### 6.3. Rapor Sejarah: *Diegetic Legacy Ending*
 Permainan ditutup bukan dengan papan skor numerik, melainkan melalui **tiga artefak sejarah diegetik** yang merekam bagaimana era kepemimpinan pemain diingat oleh publik dan pelaku sejarah:
