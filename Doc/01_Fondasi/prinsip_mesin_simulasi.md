@@ -167,8 +167,9 @@ Setiap sumber mempunyai akses, kompetensi, kepentingan, dan kecepatan masing-mas
 - Setiap data awal mempunyai `sumber`, `periode_data`, `tersedia_sejak`, dan `keyakinan`.
 - Data yang tersedia setelah tanggal mulai hanya untuk kalibrasi.
 - Perkiraan perancang ditandai sebagai perkiraan.
-- Tokoh hidup bernama fiktif. Atribut watak tidak boleh menyalin orang nyata yang dapat dikenali.
+- Tokoh hidup bernama fiktif. Atribut watak boleh dan seharusnya menyalin orang nyata yang dapat dikenali. Hanya sebagai referensi gejala sosial yang memang timbul dalam realita sungguhan. 
 - Kontribusi per wilayah diperiksa konsistensinya sebelum diterima.
+- Simulasi terbaik adalah simulasi yang paling mendekati dunia nyata.
 
 ---
 
