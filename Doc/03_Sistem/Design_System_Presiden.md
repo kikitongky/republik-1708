@@ -110,6 +110,8 @@ Setiap instruksi Presiden harus melewati filter kewenangan formal, kapasitas bir
 
 ## 4. Sistem Pidato Modular & Ruang Publik
 
+> Rincian panggung/venue, nuansa diksi, *framing* pers, salah tafsir publik, debat pakar, dan respon pasca-pidato berada di [Design_System_Pidato_Komunikasi.md](./Design_System_Pidato_Komunikasi.md).
+
 Komunikasi Presiden bukan sekadar teks naratif, melainkan intervensi langsung terhadap ekspektasi publik, redaksi media, jaringan digital, dan pasar.
 
 ### 4.1. Perakitan Pidato Kenegaraan

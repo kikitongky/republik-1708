@@ -24,6 +24,8 @@ Doc/
 ├── 03_Sistem/
 │   ├── Design_System.md                       # Ringkasan eksekutif (Executive Summary)
 │   ├── Design_System_Presiden.md              # Mekanika kepresidenan, pidato, Credibility Debt
+│   ├── Design_System_Lingkar_Istana.md        # Paspampres, Kemensetneg, Seskab, KSP, Jubir, Protokol, Dokter
+│   ├── Design_System_Pidato_Komunikasi.md     # Panggung pidato, nuansa diksi, framing pers, efek berantai
 │   ├── Design_System_Waktu.md                 # Kalender riil 2024–2034, Q1–Q4, slot agenda, lag
 │   ├── Design_System_Birokrasi.md             # Aktor, organisasi, pipa kebijakan, & epistemik
 │   ├── Design_System_Daerah.md                # Dinamika daerah, pemda, otonomi, & penguasa kecil
@@ -63,6 +65,8 @@ Doc/
 | [02_Pengalaman/Experience_Design.md](./02_Pengalaman/Experience_Design.md) | `SOLID` | Draft 0.4 tersinkron penuh (kalender 2024–2034, Q1–Q4, pers & 5 medsos, karakter, KTT/tamu negara). |
 | [03_Sistem/Design_System.md](./03_Sistem/Design_System.md) | `SUMMARY` | Ringkasan eksekutif ringkas & hub navigasi (`C-7`). |
 | [03_Sistem/Design_System_Presiden.md](./03_Sistem/Design_System_Presiden.md) | `SOLID` | Kalender riil **2024–2034**, 79 th merdeka, `U-8`, pers & 5 medsos, dan *seeded determinism* (`C-5`). |
+| [03_Sistem/Design_System_Lingkar_Istana.md](./03_Sistem/Design_System_Lingkar_Istana.md) | `DRAFT` | Draft 0.1 — Paspampres, Kemensetneg, Seskab, KSP, Jubir, Biro Protokol/Pers, Stafsus, Tim Dokter, *bubble effect*, & *insider leak*. |
+| [03_Sistem/Design_System_Pidato_Komunikasi.md](./03_Sistem/Design_System_Pidato_Komunikasi.md) | `DRAFT` | Draft 0.1 — 7 komponen pidato modular, 7 panggung (*venue*), nuansa diksi, 7 gelombang pembacaan, & respon pasca-pidato. |
 | [03_Sistem/Design_System_Waktu.md](./03_Sistem/Design_System_Waktu.md) | `SOLID` | Kalender Masehi riil **14 Feb 2024 – 20 Okt 2034** (**~3.900 / 3.901 hari**), `days_since_start`, `Q1–Q4`, `U-2`/`U-6`/`U-7`/`U-8`. |
 | [03_Sistem/Design_System_Birokrasi.md](./03_Sistem/Design_System_Birokrasi.md) | `PARTIAL` | Atribut laporan dipisah `public` vs `hidden` (`U-10`); butuh skema numerik di `05_Spesifikasi/`. |
 | [03_Sistem/Design_System_Daerah.md](./03_Sistem/Design_System_Daerah.md) | `DRAFT` | Dinamika daerah, pemda, otonomi daerah, & *penguasa kecil*. |
