@@ -624,7 +624,7 @@ Contohnya:
 
 #### Layer E — *Presidential Knowledge Layer*
 
-Presiden menerima sebagian informasi berdasarkan akses, jadwal, prioritas, hubungan politik, dan kapasitas perhatiannya.
+Presiden menerima sebagian informasi berdasarkan akses, jadwal, prioritas, hubungan politik, dan kapasitas perhatiannya. Rincian mekanik *attribute masking* ala *Football Manager* (level `L0–L4`, bahasa rentang seperti *"diduga dekat"* → *"terbukti dekat"*, **Papan Data Daerah**, 7 kanal pemantauan, dan peluruhan data usang) dijabarkan di [Design_System_Pengetahuan_Berbasis_Pemantauan.md](./Design_System_Pengetahuan_Berbasis_Pemantauan.md).
 
 Informasi yang tersedia di layar pemain bukan representasi lengkap dari dunia.
 

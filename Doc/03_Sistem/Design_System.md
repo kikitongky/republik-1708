@@ -38,7 +38,7 @@
 | **Pengalaman Pemain** | [Experience_Design.md](../02_Pengalaman/Experience_Design.md) | *Zero-HUD*, 3 lapis dokumen (`U-5`), *Warga Tetap* (`U-9`), kriteria uji A–K. |
 | **Kepresidenan** | [Design_System_Presiden.md](./Design_System_Presiden.md), [Lingkar Istana](./Design_System_Lingkar_Istana.md), [Pidato & Komunikasi](./Design_System_Pidato_Komunikasi.md) | Aksi Presiden, Paspampres/Seskab/Setneg/KSP/Jubir, panggung & nuansa pidato, *Credibility Debt*, *ending*. |
 | **Waktu & Kalender** | [Design_System_Waktu.md](./Design_System_Waktu.md) | Kalender riil 2024–2034, `Q1–Q4`, *Dual-Mode Time*, `days_since_start`, *lag*. |
-| **Birokrasi & Epistemik** | [Design_System_Birokrasi.md](./Design_System_Birokrasi.md) | Pipa kanonik 5 tahap (`C-6`), *public* vs *hidden*, *slow-walking*, *override*. |
+| **Birokrasi & Epistemik** | [Design_System_Birokrasi.md](./Design_System_Birokrasi.md), [Pengetahuan & Pemantauan](./Design_System_Pengetahuan_Berbasis_Pemantauan.md) | Pipa kanonik 5 tahap (`C-6`), *attribute masking* ala *FM* (L0–L4), papan data daerah, *slow-walking*. |
 | **Kausalitas** | [Design_System_Kelindan.md](./Design_System_Kelindan.md) | Jaringan stok-aliran, 5 rantai domino, *feedback loops*, determinisme *seed*. |
 | **Karakter & Aktor** | [Design_System_Karakter.md](./Design_System_Karakter.md) & [Karakter/](./Karakter/) | Hub & 7 folder profil karakter spesifik per bidang (eksekutif s.d. *Warga Tetap*). |
 | **Domain Indonesia** | `Sosial`, `Ekonomi`, `Politik`, `Kebudayaan`, `Ekologi_Agraria`, `Hukum_Keamanan`, `HAM_Trauma_Kolektif`, `Imigrasi`, `Media_Informasi`, `Geopolitik_Diplomasi`, `Pendidikan_Kesehatan`, `Daerah` | Spesifikasi tematik di folder `03_Sistem/` (lihat indeks [Doc/README.md](../README.md)). |

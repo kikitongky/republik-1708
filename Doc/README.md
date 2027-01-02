@@ -29,6 +29,7 @@ Doc/
 │   ├── Design_System_Pidato_Komunikasi.md     # Panggung pidato, nuansa diksi, framing pers, efek berantai
 │   ├── Design_System_Waktu.md                 # Kalender riil 2024–2034, Q1–Q4, slot agenda, lag
 │   ├── Design_System_Birokrasi.md             # Aktor, organisasi, pipa kebijakan, & epistemik
+│   ├── Design_System_Pengetahuan_Berbasis_Pemantauan.md # Attribute masking ala FM, papan data daerah, L0–L4
 │   ├── Design_System_Daerah.md                # Dinamika daerah, pemda, otonomi, & penguasa kecil
 │   ├── Design_System_Imigrasi.md              # Brain drain, PMI, remitansi, WNA bekerja/usaha ilegal (Bali)
 │   ├── Design_System_Karakter.md              # Hub & indeks desain karakter
@@ -71,6 +72,7 @@ Doc/
 | [03_Sistem/Design_System_Pidato_Komunikasi.md](./03_Sistem/Design_System_Pidato_Komunikasi.md) | `DRAFT` | Draft 0.1 — 7 komponen pidato modular, 7 panggung (*venue*), nuansa diksi, 7 gelombang pembacaan, & respon pasca-pidato. |
 | [03_Sistem/Design_System_Waktu.md](./03_Sistem/Design_System_Waktu.md) | `SOLID` | Kalender Masehi riil **14 Feb 2024 – 20 Okt 2034** (**~3.900 / 3.901 hari**), `days_since_start`, `Q1–Q4`, `U-2`/`U-6`/`U-7`/`U-8`. |
 | [03_Sistem/Design_System_Birokrasi.md](./03_Sistem/Design_System_Birokrasi.md) | `PARTIAL` | Atribut laporan dipisah `public` vs `hidden` (`U-10`); butuh skema numerik di `05_Spesifikasi/`. |
+| [03_Sistem/Design_System_Pengetahuan_Berbasis_Pemantauan.md](./03_Sistem/Design_System_Pengetahuan_Berbasis_Pemantauan.md) | `DRAFT` | Draft 0.1 — *attribute masking* ala *FM* (L0–L4), kamus bahasa rentang, **Papan Data Daerah**, 7 kanal pemantauan, & peluruhan data usang (*mandeg*). |
 | [03_Sistem/Design_System_Daerah.md](./03_Sistem/Design_System_Daerah.md) | `DRAFT` | Dinamika daerah, pemda, otonomi daerah, & *penguasa kecil*. |
 | [03_Sistem/Design_System_Imigrasi.md](./03_Sistem/Design_System_Imigrasi.md) | `DRAFT` | Draft 0.1 — *brain drain*/PMI saat negara kalut, WNA bekerja/usaha ilegal (Bali), Ditjen Imigrasi/BP2MI, & integrasi *Kelindan*. |
 | [03_Sistem/Design_System_Karakter.md](./03_Sistem/Design_System_Karakter.md) | `SOLID` | Draft 0.2 — hub & indeks yang dipecah ke 7 folder bidang di `03_Sistem/Karakter/`. |
