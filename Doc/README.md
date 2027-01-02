@@ -19,6 +19,7 @@ Doc/
 │   ├── Identitas_Konstitusi_Bangsa.md         # Pancasila, UUD 1945, hierarki hukum, karakter bangsa, manuver
 │   ├── World_Design.md                        # Lore bible, 4 era sejarah (79 th merdeka), & zona konflik
 │   ├── Data_Awal_2024.md                      # Angka awal bersumber (beras, kurs, APBN, kursi DPR 2024)
+│   ├── prinsip_mesin_simulasi.md              # Prinsip dasar mesin simulasi
 │   └── Research_Foundation_Social_Simulation.md  # Pondasi riset simulasi sosial & agen otonom
 ├── 02_Pengalaman/
 │   └── Experience_Design.md                   # Pengalaman pemain, Zero-HUD, & kontrak UI-Mesin
@@ -29,7 +30,9 @@ Doc/
 │   ├── Design_System_Pidato_Komunikasi.md     # Panggung pidato, nuansa diksi, framing pers, efek berantai
 │   ├── Design_System_Waktu.md                 # Kalender riil 2024–2034, Q1–Q4, slot agenda, lag
 │   ├── Design_System_Birokrasi.md             # Aktor, organisasi, pipa kebijakan, & epistemik
-│   ├── Design_System_Pengetahuan_Berbasis_Pemantauan.md # Attribute masking ala FM, papan data daerah, L0–L4
+│   ├── Design_System_Pengetahuan_Berbasis_Pemantauan.md # Attribute masking ala FM, bahasa rentang, L0–L4
+│   ├── Design_System_Papan_Pantau.md          # Kartu papan pantau, keadaan kartu, & sumber informasi
+│   ├── Design_System_Resolusi.md              # Resolusi simulasi & tingkat rincian data
 │   ├── Design_System_Daerah.md                # Dinamika daerah, pemda, otonomi, & penguasa kecil
 │   ├── Design_System_Imigrasi.md              # Brain drain, PMI, remitansi, WNA bekerja/usaha ilegal (Bali)
 │   ├── Design_System_Karakter.md              # Hub & indeks desain karakter
