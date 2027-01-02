@@ -36,4 +36,4 @@ Karakter tidak boleh datar ("baik" vs "jahat"). Setiap aktor penting dirancang m
 
 * **Dinamika Hidup:** Sepanjang dua periode, setiap tokoh kunci dapat **diangkat / *reshuffle* / dimutasi**, **terseret kasus hukum/KPK**, **berkhianat / membocorkan dokumen** saat *red line* dilanggar, **pindah haluan jelang 2029/2034**, atau **mundur/pensiun/menghilang/bermigrasi**.
 * **Pemisahan Data (`data/actors/`, `ADR-002`):** Profil statis dipisah dari status dinamis; atribut **`public_persona`** terpisah tegas dari **`behavior_hidden`** (integritas, oportunisme, loyalitas, *red lines*, afiliasi silang) agar *Zero-HUD* tetap terjaga.
-* **Rujukan Riset (`ADR-011`):** Model pengambilan keputusan otonom aktor (*utility scoring*, *bounded rationality*, *principal–agent*) merujuk ke [ResearchFoundation](../01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md).
+* **Rujukan Riset (`ADR-011`):** Model pengambilan keputusan otonom aktor (*utility scoring*, *bounded rationality*, *principal–agent*) merujuk ke [Research_Foundation_Social_Simulation.md](../01_Fondasi/Research_Foundation_Social_Simulation.md).

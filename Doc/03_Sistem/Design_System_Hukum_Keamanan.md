@@ -11,7 +11,7 @@
 
 ## 1. Prinsip Dasar: Monopoli Kekerasan Tidak Steril
 
-Di **Republik 1708**, aparat keamanan, intelijen, dan penegak hukum bukan "tombol represi" yang patuh 100% tanpa biaya. Mereka adalah **aktor otonom dengan kepentingan kelembagaan dan faksi internal sendiri** (prinsip *principal–agent problem* dalam `ResearchFoundation`, `ADR-011`):
+Di **Republik 1708**, aparat keamanan, intelijen, dan penegak hukum bukan "tombol represi" yang patuh 100% tanpa biaya. Mereka adalah **aktor otonom dengan kepentingan kelembagaan dan faksi internal sendiri** (prinsip *principal–agent problem* dalam `Research_Foundation_Social_Simulation.md`, `ADR-011`):
 
 1. **Warisan Impunitas & Operasi Senyap:** Tiga dekade otoritarianisme menanamkan doktrin operasi tertutup, budaya melindungi korps (*esprit de corps*), dan keengganan tunduk penuh pada pengawasan sipil.
 2. **Alat Negara Bermata Dua:** Semakin sering Presiden memakai aparat dan intelijen untuk kepentingan politik pribadi/koalisi, semakin kuat daya tawar mereka di hadapan Presiden—hingga batas ketika Presiden justru tersandera oleh alatnya sendiri.

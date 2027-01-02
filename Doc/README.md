@@ -19,7 +19,7 @@ Doc/
 │   ├── Identitas_Konstitusi_Bangsa.md         # Pancasila, UUD 1945, hierarki hukum, karakter bangsa, manuver
 │   ├── World_Design.md                        # Lore bible, 4 era sejarah (79 th merdeka), & zona konflik
 │   ├── Data_Awal_2024.md                      # Angka awal bersumber (beras, kurs, APBN, kursi DPR 2024)
-│   └── ResearchFoundation:SocialSimulation&AutonomousAgents.md  # Pondasi riset simulasi sosial & agen otonom
+│   └── Research_Foundation_Social_Simulation.md  # Pondasi riset simulasi sosial & agen otonom
 ├── 02_Pengalaman/
 │   └── Experience_Design.md                   # Pengalaman pemain, Zero-HUD, & kontrak UI-Mesin
 ├── 03_Sistem/
@@ -59,10 +59,10 @@ Doc/
 | :--- | :--- | :--- |
 | [README.md](../README.md) | `PARTIAL` | Tersinkron (`U-8`, Android, premis utama, peta dokumentasi). |
 | [01_Fondasi/Premis_Utama.md](./01_Fondasi/Premis_Utama.md) | `SOLID` | **Kanonik** — profil protagonis (fiktif, `ADR-009`), bayangan 1998, & taruhan politik 2024–2034. |
-| [01_Fondasi/Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md) | `DRAFT` | Draft 0.1 — angka awal bersumber & bertanggal (beras, kurs/APBN 2024, kursi DPR 2024–2029 & pembanding 2019–2024). |
+| [01_Fondasi/Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md) | `DRAFT` | Draft 0.2 — dua tanggal (`periode_data` & `tersedia_sejak`), memisahkan data awal ≤14 Feb 2024 dari `HANYA KALIBRASI` (`ADR-012`). |
 | [01_Fondasi/Filosofi_Design.md](./01_Fondasi/Filosofi_Design.md) | `SOLID` | Jangkar etis & filosofis utama. |
 | [01_Fondasi/Identitas_Konstitusi_Bangsa.md](./01_Fondasi/Identitas_Konstitusi_Bangsa.md) | `DRAFT` | Draft 0.1 — Pancasila, UUD 1945, hierarki hukum, Bhinneka Tunggal Ika, norma hidup, & matriks manuver Presiden. |
-| [01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md](./01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md) | `REFERENCE` | Pondasi riset simulasi sosial & agen otonom (`ADR-011`) — acuan wajib pengembangan `03_Sistem/`. |
+| [01_Fondasi/Research_Foundation_Social_Simulation.md](./01_Fondasi/Research_Foundation_Social_Simulation.md) | `REFERENCE` | Pondasi riset simulasi sosial & agen otonom (`ADR-011`) — acuan wajib pengembangan `03_Sistem/`. |
 | [01_Fondasi/World_Design.md](./01_Fondasi/World_Design.md) | `PARTIAL` | Tersinkron (79 th merdeka, kalender 2024–2034, `ADR-009`/`ADR-010`). Rujukan data awal di [Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md). |
 | [02_Pengalaman/Experience_Design.md](./02_Pengalaman/Experience_Design.md) | `SOLID` | Draft 0.4 tersinkron penuh (kalender 2024–2034, Q1–Q4, pers & 5 medsos, karakter, KTT/tamu negara). |
 | [03_Sistem/Design_System.md](./03_Sistem/Design_System.md) | `SUMMARY` | Ringkasan eksekutif ringkas & hub navigasi (`C-7`). |
@@ -81,11 +81,11 @@ Doc/
 | [03_Sistem/Design_System_Kebudayaan.md](./03_Sistem/Design_System_Kebudayaan.md) | `DRAFT` | Draft 0.1 (ABS, patronase, adat, agama, seni, satire). |
 | [03_Sistem/Design_System_Ekologi_Agraria.md](./03_Sistem/Design_System_Ekologi_Agraria.md) | `DRAFT` | Draft 0.1 (tambang, sawit, AMDAL, karhutla/banjir musiman, konflik agraria). |
 | [03_Sistem/Design_System_Hukum_Keamanan.md](./03_Sistem/Design_System_Hukum_Keamanan.md) | `SOLID` | Draft 0.2 — arsitektur Polri/TNI/BIN/BSSN/Bakamla/PPATK/KPK/Komnas HAM, mekanik alat negara Presiden, & integrasi penuh *Kelindan*. |
-| [03_Sistem/Design_System_HAM_Trauma_Kolektif.md](./03_Sistem/Design_System_HAM_Trauma_Kolektif.md) | `DRAFT` | Draft 0.1 — katalog luka sejarah HAM RI (kolonial, 1965, Petrus, Priok, Talangsari, DOM Aceh, 1997–1998, Sampit/Poso/Ambon, Wamena, Munir), belahan generasi, mekanik *"hantu masa lalu"*, & *Kelindan*. |
+| [03_Sistem/Design_System_HAM_Trauma_Kolektif.md](./03_Sistem/Design_System_HAM_Trauma_Kolektif.md) | `DRAFT` | Draft 0.1 — pengakuan Jan 2023 (12 kasus HAM berat) & **Inpres 2/2023**, belahan generasi, mekanik *"hantu masa lalu"*, & *Kelindan*. |
 | [03_Sistem/Design_System_Media_Informasi.md](./03_Sistem/Design_System_Media_Informasi.md) | `SOLID` | Draft 0.2 — dinamika pers (dibeli/iklan/ditekan/dibredel), **5 medsos (Instagram, YouTube, X, Threads, TikTok)**, & amplifikasi lintas-platform. |
 | [03_Sistem/Design_System_Geopolitik_Diplomasi.md](./03_Sistem/Design_System_Geopolitik_Diplomasi.md) | `DRAFT` | Draft 0.1 (G20, ASEAN, COP, PBB, kunjungan & tamu negara, *away-from-desk vacuum*). |
 | [03_Sistem/Design_System_Pendidikan_Kesehatan.md](./03_Sistem/Design_System_Pendidikan_Kesehatan.md) | `DRAFT` | Draft 0.1 (UKT/SPP, guru honorer, 3T, BPJS, stunting, harga obat/pembalut). |
-| [04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md) | `ACTIVE` | Semua konflik `C-1`–`C-7` `RESOLVED`; `ADR-008`–`ADR-011` aktif; `ADR-001` `DEFERRED`. |
+| [04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md) | `ACTIVE` | Semua konflik `C-1`–`C-7` `RESOLVED`; `ADR-008`–`ADR-012` aktif; `ADR-001` `DEFERRED`. |
 | [04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md](./04_Arsitektur_Dan_Keputusan/Tech_Architecture_Review.md) | `SOLID` | *Stack-agnostic* — tersinkron `days_since_start` & ~3.900 hari. |
 | [05_Spesifikasi/README.md](./05_Spesifikasi/README.md) | `MISSING` | **Langkah besar berikutnya:** 8 spesifikasi kanonik P0–P2 sebelum *coding*. |
 
@@ -95,14 +95,14 @@ Doc/
 
 Jika terjadi perbedaan antar dokumen, gunakan **urutan otoritas berikut** (nomor lebih kecil **mengalahkan** nomor lebih besar):
 
-1. **[04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md)** — Keputusan baku (`ACCEPTED` / `RESOLVED`), termasuk `ADR-009` (nama lembaga asli, **orang hidup fiktif**) & `ADR-011` (`ResearchFoundation`).
+1. **[04_Arsitektur_Dan_Keputusan/Decision_Log.md](./04_Arsitektur_Dan_Keputusan/Decision_Log.md)** — Keputusan baku (`ACCEPTED` / `RESOLVED`), termasuk `ADR-009` (nama lembaga asli, **orang hidup fiktif**), `ADR-011` (`Research_Foundation_Social_Simulation.md`), & `ADR-012` (**titik cabang 14 Feb 2024**).
 2. **`05_Spesifikasi/Spec_*.md`** — Spesifikasi formal & skema data kanonik *(jika sudah ditulis)*.
 3. **Fondasi Utama (`01_Fondasi/`):**
    - **[Premis_Utama.md](./01_Fondasi/Premis_Utama.md)** — Siapa Presiden yang dimainkan & taruhan perpolitikan 2024–2034.
    - **[Filosofi_Design.md](./01_Fondasi/Filosofi_Design.md)** & **[Identitas_Konstitusi_Bangsa.md](./01_Fondasi/Identitas_Konstitusi_Bangsa.md)** — Etika desain, Pancasila, UUD 1945, & norma bangsa.
-   - **[World_Design.md](./01_Fondasi/World_Design.md)**, **[Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md)**, & **[ResearchFoundation](./01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md)** — Dunia, angka awal bersumber, & metodologi riset.
+   - **[World_Design.md](./01_Fondasi/World_Design.md)**, **[Data_Awal_2024.md](./01_Fondasi/Data_Awal_2024.md)**, & **[Research_Foundation_Social_Simulation.md](./01_Fondasi/Research_Foundation_Social_Simulation.md)** — Dunia, angka awal bersumber, & metodologi riset.
 4. **[02_Pengalaman/Experience_Design.md](./02_Pengalaman/Experience_Design.md)** — Kontrak pengalaman pemain, *Zero-HUD*, & kriteria uji A–K.
 5. **Dokumen di `03_Sistem/` & `03_Sistem/Karakter/`** — Mekanika subsistem, jaringan kausal *Kelindan*, & profil karakter per bidang.
 6. **[03_Sistem/Design_System.md](./03_Sistem/Design_System.md)** & **[README.md](../README.md)** — Ringkasan eksekutif (bukan sumber rinci).
 
-> **Urutan Baca Cepat untuk AI Agent Baru:** `Decision_Log.md` → `Premis_Utama.md` → `Experience_Design.md` → dokumen `03_Sistem/` yang relevan dengan tugas → `ResearchFoundation` (untuk perancangan mekanik/agen).
+> **Urutan Baca Cepat untuk AI Agent Baru:** `Decision_Log.md` → `Premis_Utama.md` → `Experience_Design.md` → dokumen `03_Sistem/` yang relevan dengan tugas → `Research_Foundation_Social_Simulation.md` (untuk perancangan mekanik/agen).

@@ -34,7 +34,7 @@
 | Aspek | Dokumen Utama | Cakupan Singkat |
 | :--- | :--- | :--- |
 | **Fondasi & Dunia** | [Premis_Utama.md](../01_Fondasi/Premis_Utama.md), [Filosofi_Design.md](../01_Fondasi/Filosofi_Design.md), [Identitas_Konstitusi_Bangsa.md](../01_Fondasi/Identitas_Konstitusi_Bangsa.md), [World_Design.md](../01_Fondasi/World_Design.md), [Data_Awal_2024.md](../01_Fondasi/Data_Awal_2024.md) | Premis protagonis & taruhan politik, etika desain, Pancasila/UUD 1945, 4 era sejarah, angka awal 2024. |
-| **Pondasi Riset** | [ResearchFoundation](../01_Fondasi/ResearchFoundation:SocialSimulation&AutonomousAgents.md) | Rujukan metodologi simulasi sosial & agen otonom bagi kontributor/agent. |
+| **Pondasi Riset** | [Research_Foundation_Social_Simulation.md](../01_Fondasi/Research_Foundation_Social_Simulation.md) | Rujukan metodologi simulasi sosial & agen otonom bagi kontributor/agent. |
 | **Pengalaman Pemain** | [Experience_Design.md](../02_Pengalaman/Experience_Design.md) | *Zero-HUD*, 3 lapis dokumen (`U-5`), *Warga Tetap* (`U-9`), kriteria uji A–K. |
 | **Kepresidenan** | [Design_System_Presiden.md](./Design_System_Presiden.md), [Lingkar Istana](./Design_System_Lingkar_Istana.md), [Pidato & Komunikasi](./Design_System_Pidato_Komunikasi.md) | Aksi Presiden, Paspampres/Seskab/Setneg/KSP/Jubir, panggung & nuansa pidato, *Credibility Debt*, *ending*. |
 | **Waktu & Kalender** | [Design_System_Waktu.md](./Design_System_Waktu.md) | Kalender riil 2024–2034, `Q1–Q4`, *Dual-Mode Time*, `days_since_start`, *lag*. |

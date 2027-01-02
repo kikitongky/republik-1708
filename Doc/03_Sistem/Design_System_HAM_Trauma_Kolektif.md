@@ -39,6 +39,15 @@ Berikut lapisan peristiwa sejarah yang membentuk *initial memory state* Republik
 
 ---
 
+### 2.1. Titik Awal Hukum Terkunci (`ADR-012`): Pengakuan Januari 2023 & Inpres Nomor 2 Tahun 2023
+
+Pemain **tidak memulai dari nol** soal pelanggaran HAM berat masa lalu:
+* Pada **Januari 2023**, pemerintah sebelumnya telah **secara resmi mengakui dan menyesalkan terjadinya 12 peristiwa pelanggaran HAM berat masa lalu** berdasarkan laporan tim penyelesaian non-yudisial.
+* Tindak lanjutnya diterbitkan melalui **Instruksi Presiden Nomor 2 Tahun 2023 (Inpres 2/2023)** tentang pelaksanaan rekomendasi penyelesaian non-yudisial (pemulihan hak korban secara terbatas di luar pengadilan, dimulai simbolis di *Rumoh Geudong*, Aceh).
+* **Status per 14 Februari 2024:** Sebagian besar pemulihan korban masih belum tuntas, keluarga korban/aktivis menolak jika pengakuan berhenti tanpa pengadilan, sementara faksi militer/elite lama masih resah jika berkas dibawa ke jalur yudisial. **Inilah beban aktif yang langsung diwarisi Presiden saat dilantik 20 Oktober 2024.**
+
+---
+
 ## 3. Belahan Memori Antar-Generasi & Antar-Segmen
 
 Trauma yang sama menghasilkan reaksi berbeda pada tiap lapisan masyarakat (`Design_System_Sosial.md`):
@@ -53,16 +62,16 @@ Trauma yang sama menghasilkan reaksi berbeda pada tiap lapisan masyarakat (`Desi
 
 ---
 
-## 4. Mekanik Presiden: Menghadapi atau Mengeksploitasi Hantu Masa Lalu
+## 4. Mekanik Presiden: Menindaklanjuti Inpres 2/2023 atau Mengeksploitasi Hantu Masa Lalu
 
-### 4.1. Lima Sikap Utama Presiden terhadap Kasus HAM Masa Lalu
+### 4.1. Lima Sikap Utama Presiden (Warisan **Inpres 2/2023** & 12 Kasus HAM Berat)
 
 | Pilihan Kebijakan / Sikap | Biaya Waktu | Efek Jangka Pendek | Risiko & Dampak Jangka Panjang |
 | :--- | :--- | :--- | :--- |
-| **1. Pembiaran / Menggantung Berkas** | 0 Slot | Aman untuk koalisi & loyalitas aparat saat ini | Kasus terus menumpuk sebagai beban **Utang HAM** (`unresolved_ham_pressure`), muncul setiap tanggal peringatan & ditagih di Dasbor **Kabinet Bayangan** |
-| **2. Pengakuan & Pemulihan Non-Yudisial Terbatas** | 2–4 Slot | Menurunkan sebagian tekanan diplomatik & memberi bantuan ke korban | Tanpa proses pengadilan, korban & aktivis menilai sebagai *"pengakuan kosong"*; faksi garis keras tetap curiga |
-| **3. Penuntasan Yudisial / Pengadilan HAM** | 4+ Slot (*berkelanjutan*) | Gejolak keras di internal TNI/Polri/elite lama; risiko sabotase & retaknya koalisi | Jika berhasil, memperkuat `rule_of_law_integrity`, menurunkan `impunity_level`, & memperbaiki reputasi global |
-| **4. Pengaburan Sejarah & Revisi Kurikulum** | 2 Slot | Menyenangkan elite lama & faksi konservatif | Benturan keras dengan akademisi, guru, & generasi muda di **media sosial**; memperburuk *Credibility Debt* |
+| **1. Membiarkannya Jadi Formalitas *(Menggantung Inpres 2/2023)*** | 0 Slot | Aman untuk koalisi & loyalitas aparat saat ini; cukup seremoni rutin | Kasus terus menumpuk sebagai beban **Utang HAM** (`unresolved_ham_pressure`), muncul setiap tanggal peringatan & ditagih di Dasbor **Kabinet Bayangan** |
+| **2. Menuntaskan Pemulihan Non-Yudisial *(Inpres 2/2023 Penuh)*** | 2–4 Slot | Menurunkan sebagian tekanan diplomatik & memberi kompensasi/pemulihan nyata ke korban | Tanpa proses pengadilan, korban & aktivis menilai belum tuntas (*"pengakuan tanpa keadilan"*); faksi garis keras tetap curiga |
+| **3. Membawanya ke Pengadilan *(Penuntasan Yudisial)*** | 4+ Slot (*berkelanjutan*) | Gejolak keras di internal TNI/Polri/elite lama; risiko sabotase & retaknya koalisi | Jika berhasil, memperkuat `rule_of_law_integrity`, menurunkan `impunity_level`, & memperbaiki reputasi global |
+| **4. Mengaburkannya *(Revisi Narasi & Kurikulum)*** | 2 Slot | Menyenangkan elite lama & faksi konservatif | Benturan keras dengan akademisi, guru, & generasi muda di **media sosial**; memperburuk *Credibility Debt* & memicu gugatan atas pengingkaran pengakuan 2023 |
 | **5. Eksploitasi / *Weaponization* Trauma** *(mis. isu "komunis/PKI", ancaman "kembali ke 1998", sentimen etnis)* | 1–2 Slot *(Pidato / Buzzer / Intelijen)* | Mengalihkan isu ekonomi/korupsi & mengunci dukungan sebagian pemilih tua/konservatif | **Sangat berbahaya:** memecah kohesi antar-generasi, memicu **bencana horizontal** (pola Sampit/Mei 98), menaikkan *panic flight* modal/warga, & merusak stabilitas jangka panjang |
 
 ### 4.2. Tiga Mekanik "Hantu Masa Lalu" yang Berjalan Otomatis
